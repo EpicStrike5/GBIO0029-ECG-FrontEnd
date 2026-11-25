@@ -2369,6 +2369,12 @@
 		(uuid "c7f2ae9d-7168-425f-84ea-eb42404e945c")
 	)
 	(junction
+		(at 67.31 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9f6db4f-80ea-4941-9212-a6ea7efb33aa")
+	)
+	(junction
 		(at 157.48 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2530,6 +2536,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 80.01) (xy 67.31 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41a8493d-daaa-4430-bb94-4354b1934559")
+	)
+	(wire
+		(pts
 			(xy 229.87 115.57) (xy 229.87 119.38)
 		)
 		(stroke
@@ -2657,6 +2673,16 @@
 			(type default)
 		)
 		(uuid "84eb9193-f89f-4fd2-aff0-a0bd18f1057e")
+	)
+	(wire
+		(pts
+			(xy 67.31 77.47) (xy 67.31 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87b4950e-e38c-4c15-9160-b61c4ce3cb04")
 	)
 	(wire
 		(pts
@@ -50149,6 +50175,85 @@
 		(uuid "e4d59d3b-62fa-4ef2-9674-067724768007")
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 67.31 77.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05567fc8-e907-40a5-a91c-3eab4da6a9fc")
+		(property "Reference" "#FLG03"
+			(at 69.215 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 72.39 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 67.31 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cff2414-79ca-499a-b8d3-bf5275b4d909")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Xiao_Seed:XIAO-ESP32-C3-SMD")
 		(at 66.04 49.53 0)
 		(unit 1)
@@ -51107,7 +51212,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 67.31 73.66 0)
+		(at 67.31 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51118,7 +51223,7 @@
 		(fields_autoplaced yes)
 		(uuid "45817e5b-3d87-4c54-b4e7-b6412bb22493")
 		(property "Reference" "#PWR08"
-			(at 67.31 80.01 0)
+			(at 67.31 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51129,7 +51234,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 67.31 77.47 0)
+			(at 67.31 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51139,7 +51244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 73.66 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51150,7 +51255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 73.66 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51161,7 +51266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 67.31 73.66 0)
+			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52413,7 +52518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d4c93da-e8b6-435f-a9d0-5e38bb54caa3")
-		(property "Reference" "TP7"
+		(property "Reference" "TP2"
 			(at 25.654 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52475,7 +52580,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "TP7")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -52894,7 +52999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7f64ef4-93da-4fee-bd0d-f4718179a30e")
-		(property "Reference" "TP6"
+		(property "Reference" "TP1"
 			(at 22.352 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52956,7 +53061,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "TP6")
+					(reference "TP1")
 					(unit 1)
 				)
 			)

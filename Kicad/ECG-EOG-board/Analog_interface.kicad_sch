@@ -561,6 +561,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -3231,6 +3408,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "DC-DC On when CTRL left open or >1.5VDC"
 		(exclude_from_sim no)
@@ -3253,7 +3545,7 @@
 		(uuid "62b2f938-5c46-44e1-a3ce-97adc7b8886e")
 	)
 	(junction
-		(at 198.12 111.76)
+		(at 189.23 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04ffd134-818c-4d26-b3f4-b8c0a1cb17a0")
@@ -3265,16 +3557,10 @@
 		(uuid "09ce8abe-3197-4f1f-8f6f-c578faef655c")
 	)
 	(junction
-		(at 215.9 111.76)
+		(at 207.01 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0b18da8a-46aa-4aed-93b8-8822d40502d0")
-	)
-	(junction
-		(at 113.03 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d652bf3-176a-4cfb-a3dd-3eace739abf8")
 	)
 	(junction
 		(at 46.99 99.06)
@@ -3283,7 +3569,7 @@
 		(uuid "0f088661-6de7-4b4d-ad83-bdb23495e416")
 	)
 	(junction
-		(at 203.2 78.74)
+		(at 193.04 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f8f57cd-1c18-4c57-91e7-f63f75d13ece")
@@ -3295,10 +3581,22 @@
 		(uuid "1c8f22fc-6e66-41a6-bab3-6db2e0a33983")
 	)
 	(junction
-		(at 217.17 78.74)
+		(at 207.01 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d6000e9-1905-4149-9722-7ce84965d9da")
+	)
+	(junction
+		(at 218.44 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20285347-b8fc-49e0-a265-7fac8e705008")
+	)
+	(junction
+		(at 139.7 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b194e31-e016-49fa-b866-9883dfb28a69")
 	)
 	(junction
 		(at 53.34 43.18)
@@ -3323,12 +3621,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "359bd151-c18d-4503-9937-8dd20bd8b783")
-	)
-	(junction
-		(at 213.36 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "38b54e02-a58b-4e58-99aa-6e8bbb53bfa3")
 	)
 	(junction
 		(at 39.37 82.55)
@@ -3359,6 +3651,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50c5e3b6-5c41-47e0-bf0c-40df5ec176b7")
+	)
+	(junction
+		(at 144.78 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54fd4826-3872-485c-864b-8a4dbd20f9d9")
+	)
+	(junction
+		(at 104.14 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5805bee3-f532-4281-afd6-a613025476f1")
+	)
+	(junction
+		(at 220.98 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ad9d92e-4d41-4012-8654-ba943382e74e")
 	)
 	(junction
 		(at 45.72 132.08)
@@ -3421,22 +3731,16 @@
 		(uuid "7c40a3a7-8fbf-4151-a311-a609672e3ba5")
 	)
 	(junction
-		(at 182.88 50.8)
+		(at 207.01 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7d7c886e-cdbd-46fd-b47e-553e38b88130")
+		(uuid "916b84e7-49b9-4679-8b00-3b66673b1781")
 	)
 	(junction
-		(at 104.14 53.34)
+		(at 113.03 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "868abd8b-8531-4b82-b65c-80ec9055371c")
-	)
-	(junction
-		(at 104.14 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8dfffd6f-a6e5-44a8-8ca0-97d2b6dd3265")
+		(uuid "9b8b699c-ed12-450a-b6e7-db789dd98e86")
 	)
 	(junction
 		(at 100.33 99.06)
@@ -3469,16 +3773,28 @@
 		(uuid "bf879f9a-e954-459b-bdd1-cccd7f945a24")
 	)
 	(junction
+		(at 48.26 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0728b0c-e184-4884-a9df-dd43d19b592d")
+	)
+	(junction
 		(at 107.95 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c958b71e-531b-46e8-bb37-5670ca7e39e2")
 	)
 	(junction
-		(at 201.93 111.76)
+		(at 193.04 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca5d0218-d02d-4157-83e6-f0b05709987f")
+	)
+	(junction
+		(at 222.25 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d437f87a-e138-4326-95e7-fd3f0cb1ddb3")
 	)
 	(junction
 		(at 102.87 143.51)
@@ -3487,22 +3803,22 @@
 		(uuid "d7d59cfb-6f5f-4fbc-a3cb-00598ba6b3d6")
 	)
 	(junction
-		(at 199.39 78.74)
+		(at 189.23 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d952d7eb-0bbe-430c-ba33-04a70aad7053")
 	)
 	(junction
-		(at 199.39 50.8)
+		(at 193.04 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db856687-0d94-4ed8-90fe-65f21b4797a3")
 	)
 	(junction
-		(at 144.78 153.67)
+		(at 139.7 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e02fac12-9ae4-4f8e-ac1c-0d84e55b4dbd")
+		(uuid "ee0f2ba4-e940-420d-9817-85a29e42d4fd")
 	)
 	(junction
 		(at 130.81 53.34)
@@ -3511,16 +3827,32 @@
 		(uuid "f46dd13f-70b5-48d5-868c-5104d2070903")
 	)
 	(junction
-		(at 144.78 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f4b6cbd6-6366-49c6-9ce9-4d6add49e08b")
-	)
-	(junction
 		(at 142.24 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9df172c-9288-4d8c-9b38-d177cec6cfcb")
+	)
+	(junction
+		(at 104.14 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fae4c3f4-05ff-47de-9948-846ac3895d53")
+	)
+	(junction
+		(at 144.78 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc0292d7-f36a-4956-9153-7e9b46a6ee69")
+	)
+	(wire
+		(pts
+			(xy 104.14 25.4) (xy 113.03 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00ca4fdd-08c9-4c39-a2ad-e63dd50769e5")
 	)
 	(wire
 		(pts
@@ -3544,17 +3876,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 143.51) (xy 152.4 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04af4e7e-54d8-4790-9d77-bd1f0988384d")
-	)
-	(wire
-		(pts
-			(xy 215.9 111.76) (xy 228.6 111.76)
+			(xy 207.01 111.76) (xy 220.98 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3624,13 +3946,13 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 25.4) (xy 113.03 25.4)
+			(xy 220.98 111.76) (xy 228.6 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "168bf0e1-c5d4-4613-9ed3-a321a10432da")
+		(uuid "1657cc34-f5af-4c4a-96b1-b7c58a14844e")
 	)
 	(wire
 		(pts
@@ -3674,7 +3996,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 50.8) (xy 189.23 50.8)
+			(xy 179.07 50.8) (xy 182.88 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3694,7 +4016,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 111.76) (xy 198.12 111.76)
+			(xy 186.69 111.76) (xy 189.23 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3754,7 +4076,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 78.74) (xy 203.2 78.74)
+			(xy 189.23 78.74) (xy 193.04 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3764,7 +4086,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 78.74) (xy 217.17 78.74)
+			(xy 207.01 78.74) (xy 218.44 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3774,7 +4096,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 71.12) (xy 224.79 73.66)
+			(xy 214.63 71.12) (xy 214.63 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3824,6 +4146,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 53.34) (xy 143.51 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36caea7b-be4c-4b04-92ca-875e9f21345d")
+	)
+	(wire
+		(pts
 			(xy 259.08 64.77) (xy 250.19 64.77)
 		)
 		(stroke
@@ -3864,6 +4196,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 33.02) (xy 44.45 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "451486bd-cd83-4b4b-8760-059a54109823")
+	)
+	(wire
+		(pts
 			(xy 33.02 96.52) (xy 39.37 96.52)
 		)
 		(stroke
@@ -3874,13 +4216,33 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 156.21) (xy 144.78 153.67)
+			(xy 144.78 162.56) (xy 144.78 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "466d89f0-eb1e-484c-9e83-925997409b36")
+	)
+	(wire
+		(pts
+			(xy 144.78 163.83) (xy 144.78 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "47396518-d7bf-480a-b44a-3957180384ce")
+	)
+	(wire
+		(pts
+			(xy 222.25 50.8) (xy 224.79 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b18646e-5b81-40f5-926d-90a7b81be7c4")
 	)
 	(wire
 		(pts
@@ -3894,7 +4256,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 104.14) (xy 223.52 106.68)
+			(xy 214.63 104.14) (xy 214.63 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3934,16 +4296,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 146.05) (xy 144.78 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "588dbc8e-d2cf-4f59-b67a-b335458aa11e")
-	)
-	(wire
-		(pts
 			(xy 53.34 43.18) (xy 58.42 43.18)
 		)
 		(stroke
@@ -3954,7 +4306,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 149.86) (xy 148.59 153.67)
+			(xy 148.59 157.48) (xy 148.59 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3974,7 +4326,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 153.67) (xy 144.78 153.67)
+			(xy 148.59 162.56) (xy 144.78 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4024,6 +4376,56 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 25.4) (xy 104.14 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60b16a27-ddd8-40bf-bf56-30926cbf9ed3")
+	)
+	(wire
+		(pts
+			(xy 144.78 143.51) (xy 152.4 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621ce8fd-2c35-4ce0-b88e-83227c6f1cc8")
+	)
+	(wire
+		(pts
+			(xy 144.78 143.51) (xy 144.78 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6260b360-45dc-4e7b-8a60-1d374f14242f")
+	)
+	(wire
+		(pts
+			(xy 52.07 33.02) (xy 48.26 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63fc85d9-2dcd-48d1-b0e9-691bd5ca22fc")
+	)
+	(wire
+		(pts
+			(xy 139.7 25.4) (xy 143.51 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653ad076-7ebe-49de-940b-a8c9dc38eee9")
+	)
+	(wire
+		(pts
 			(xy 114.3 99.06) (xy 100.33 99.06)
 		)
 		(stroke
@@ -4034,7 +4436,17 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 43.18) (xy 220.98 45.72)
+			(xy 144.78 152.4) (xy 144.78 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77cba4dc-cad8-4d01-9b26-0c9d5a3d55ca")
+	)
+	(wire
+		(pts
+			(xy 214.63 43.18) (xy 214.63 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4044,7 +4456,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 71.12) (xy 209.55 73.66)
+			(xy 199.39 71.12) (xy 199.39 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4064,7 +4476,17 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 50.8) (xy 213.36 50.8)
+			(xy 113.03 25.4) (xy 130.81 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f0a620f-16f6-4c28-b896-4abd28d2d0f2")
+	)
+	(wire
+		(pts
+			(xy 193.04 50.8) (xy 207.01 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4084,7 +4506,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 53.34) (xy 143.51 53.34)
+			(xy 130.81 53.34) (xy 139.7 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4094,7 +4516,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 104.14) (xy 208.28 106.68)
+			(xy 199.39 104.14) (xy 199.39 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4114,7 +4536,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 53.34) (xy 113.03 53.34)
+			(xy 93.98 53.34) (xy 104.14 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4124,7 +4546,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 78.74) (xy 217.17 78.74)
+			(xy 193.04 78.74) (xy 207.01 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4164,7 +4586,17 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 78.74) (xy 199.39 78.74)
+			(xy 104.14 53.34) (xy 113.03 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95135d1a-232b-44a4-9d96-97bf7ad999f8")
+	)
+	(wire
+		(pts
+			(xy 186.69 78.74) (xy 189.23 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4211,16 +4643,6 @@
 			(type default)
 		)
 		(uuid "a380d98c-5e8c-4c8f-9f45-4a71f7062619")
-	)
-	(wire
-		(pts
-			(xy 213.36 50.8) (xy 224.79 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a53f54bf-fc21-4aed-8acb-f5a60c8ae58b")
 	)
 	(wire
 		(pts
@@ -4284,23 +4706,13 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 30.48) (xy 71.12 30.48)
+			(xy 44.45 25.4) (xy 78.74 25.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "acbf00e6-4ce6-41ab-98a5-101c4655717c")
-	)
-	(wire
-		(pts
-			(xy 71.12 25.4) (xy 78.74 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad90ded4-b65d-494f-9603-21825d7782c0")
 	)
 	(wire
 		(pts
@@ -4334,16 +4746,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 30.48) (xy 71.12 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b58f3f46-36ad-467e-b444-e4adcd458ff7")
-	)
-	(wire
-		(pts
 			(xy 142.24 135.89) (xy 157.48 135.89)
 		)
 		(stroke
@@ -4354,26 +4756,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 25.4) (xy 130.81 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7b16475-7dc0-4484-b3f1-efe756f1e4fa")
-	)
-	(wire
-		(pts
-			(xy 93.98 53.34) (xy 104.14 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba1b63aa-b97d-421b-b3da-72ce04cb1a4c")
-	)
-	(wire
-		(pts
 			(xy 142.24 135.89) (xy 110.49 143.51)
 		)
 		(stroke
@@ -4381,16 +4763,6 @@
 			(type default)
 		)
 		(uuid "be0927c5-68e4-4484-a27a-db08ff3638a0")
-	)
-	(wire
-		(pts
-			(xy 93.98 25.4) (xy 104.14 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c013ddc2-22f8-4ca6-a80b-6ffbb4e9345c")
 	)
 	(wire
 		(pts
@@ -4464,7 +4836,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 43.18) (xy 205.74 45.72)
+			(xy 199.39 43.18) (xy 199.39 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4494,6 +4866,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 25.4) (xy 44.45 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a72e74-cfa8-410f-8589-900193dbe207")
+	)
+	(wire
+		(pts
 			(xy 71.12 35.56) (xy 71.12 53.34)
 		)
 		(stroke
@@ -4514,16 +4896,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 50.8) (xy 182.88 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d998d45e-d844-4a8f-8d0b-1e67da25c1bd")
-	)
-	(wire
-		(pts
 			(xy 152.4 143.51) (xy 157.48 143.51)
 		)
 		(stroke
@@ -4534,7 +4906,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 111.76) (xy 215.9 111.76)
+			(xy 193.04 111.76) (xy 207.01 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4554,13 +4926,23 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 50.8) (xy 199.39 50.8)
+			(xy 190.5 50.8) (xy 193.04 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e2c85360-50c3-43b4-84c9-e87522f21329")
+	)
+	(wire
+		(pts
+			(xy 207.01 50.8) (xy 222.25 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f4d58b-76df-40e9-8f6e-0b0208b90212")
 	)
 	(wire
 		(pts
@@ -4584,7 +4966,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 111.76) (xy 201.93 111.76)
+			(xy 189.23 111.76) (xy 193.04 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4594,7 +4976,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 25.4) (xy 143.51 25.4)
+			(xy 130.81 25.4) (xy 139.7 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4621,6 +5003,16 @@
 			(type default)
 		)
 		(uuid "e9ba6a8f-7455-401f-9ee1-879f3b37e3a4")
+	)
+	(wire
+		(pts
+			(xy 218.44 78.74) (xy 220.98 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed0b196d-9b96-4cfb-9e1e-1b47deae94e1")
 	)
 	(wire
 		(pts
@@ -4653,16 +5045,6 @@
 		(uuid "fb85bba6-22ea-418b-817d-18818ec7099c")
 	)
 	(label "SCL_ISO"
-		(at 114.3 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05c341fd-add3-4c53-8b53-616c7ee473ae")
-	)
-	(label "SDA_ISO"
 		(at 114.3 99.06 0)
 		(effects
 			(font
@@ -4670,7 +5052,17 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "191d3cf5-041e-4c54-844b-672b50ac6568")
+		(uuid "3fd8a900-5696-4708-8cf6-39f6c21888a6")
+	)
+	(label "SDA_ISO"
+		(at 114.3 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50c3e912-2791-4ac9-88b1-c400434bb538")
 	)
 	(label "SCL_ISO"
 		(at 267.97 95.25 0)
@@ -4821,7 +5213,7 @@
 	)
 	(hierarchical_label "B2_OUT"
 		(shape input)
-		(at 187.96 111.76 180)
+		(at 179.07 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4865,7 +5257,7 @@
 	)
 	(hierarchical_label "A_OUT"
 		(shape input)
-		(at 189.23 78.74 180)
+		(at 179.07 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4876,7 +5268,7 @@
 	)
 	(symbol
 		(lib_id "power:+5VA")
-		(at 220.98 43.18 0)
+		(at 214.63 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4885,8 +5277,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01bed9e2-6d55-4c5e-9e52-136342b15eb8")
-		(property "Reference" "#PWR058"
-			(at 220.98 46.99 0)
+		(property "Reference" "#PWR071"
+			(at 214.63 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4897,7 +5289,7 @@
 			)
 		)
 		(property "Value" "+5VA"
-			(at 220.472 39.37 0)
+			(at 214.122 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4907,7 +5299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 43.18 0)
+			(at 214.63 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,7 +5310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 43.18 0)
+			(at 214.63 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,7 +5321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 220.98 43.18 0)
+			(at 214.63 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4945,7 +5337,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR058")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -4962,7 +5354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "079aa313-38ea-4ba1-82c3-b54a19a53546")
-		(property "Reference" "C14"
+		(property "Reference" "C31"
 			(at 83.566 136.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4973,7 +5365,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2u"
+		(property "Value" "4.7u"
 			(at 83.566 140.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5026,7 +5418,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C14")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -5034,7 +5426,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 215.9 106.68 0)
+		(at 207.01 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5044,8 +5436,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ab344d1-04c3-4980-b011-4d5d52e2ad3a")
-		(property "Reference" "D14"
-			(at 215.9 100.33 0)
+		(property "Reference" "D13"
+			(at 207.01 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5055,7 +5447,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 215.9 102.87 0)
+			(at 207.01 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5065,7 +5457,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 217.805 103.505 0)
+			(at 208.915 103.505 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5077,7 +5469,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 212.852 106.68 0)
+			(at 203.962 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5088,7 +5480,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 215.9 106.68 0)
+			(at 207.01 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,7 +5502,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "D14")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -5127,7 +5519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0bb60e79-e7f3-4ce6-a98f-18979fc348d0")
-		(property "Reference" "C16"
+		(property "Reference" "C25"
 			(at 40.386 136.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5191,7 +5583,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C16")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -5199,7 +5591,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 44.45 33.02 90)
+		(at 52.07 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5209,8 +5601,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bed2d51-cfa1-4a58-89f7-b822e2c809e4")
-		(property "Reference" "#PWR023"
-			(at 50.8 33.02 0)
+		(property "Reference" "#PWR039"
+			(at 58.42 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5221,7 +5613,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 48.26 33.0199 90)
+			(at 55.88 33.0199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5232,7 +5624,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 33.02 0)
+			(at 52.07 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5243,7 +5635,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 33.02 0)
+			(at 52.07 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5254,7 +5646,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 44.45 33.02 0)
+			(at 52.07 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5270,7 +5662,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR023")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -5278,7 +5670,7 @@
 	)
 	(symbol
 		(lib_id "power:+5VA")
-		(at 223.52 104.14 0)
+		(at 214.63 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5287,8 +5679,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0cff8b11-debe-414e-820d-9b7344a4ea0e")
-		(property "Reference" "#PWR066"
-			(at 223.52 107.95 0)
+		(property "Reference" "#PWR073"
+			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5299,7 +5691,7 @@
 			)
 		)
 		(property "Value" "+5VA"
-			(at 223.012 100.33 0)
+			(at 214.122 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5309,7 +5701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 104.14 0)
+			(at 214.63 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5320,7 +5712,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 104.14 0)
+			(at 214.63 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5331,7 +5723,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 223.52 104.14 0)
+			(at 214.63 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5347,7 +5739,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR066")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -5355,7 +5747,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 199.39 74.93 0)
+		(at 189.23 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5364,8 +5756,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d26a8a4-bb1a-4333-b42a-31905721af48")
-		(property "Reference" "R48"
-			(at 197.104 74.93 90)
+		(property "Reference" "R54"
+			(at 186.944 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5375,7 +5767,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 201.676 74.93 90)
+			(at 191.516 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5385,7 +5777,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 197.612 74.93 90)
+			(at 187.452 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5396,7 +5788,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 74.93 0)
+			(at 189.23 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5407,7 +5799,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 199.39 74.93 0)
+			(at 189.23 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5426,7 +5818,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R48")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -5434,7 +5826,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 201.93 115.57 0)
+		(at 193.04 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5443,8 +5835,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e8db043-13f8-42f5-887f-ebe8d178a360")
-		(property "Reference" "C22"
-			(at 202.946 113.538 0)
+		(property "Reference" "C40"
+			(at 194.056 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5455,7 +5847,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 202.946 117.856 0)
+			(at 194.056 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5466,7 +5858,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 202.8952 119.38 0)
+			(at 194.0052 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5477,7 +5869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 115.57 0)
+			(at 193.04 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5488,7 +5880,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 201.93 115.57 0)
+			(at 193.04 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5507,7 +5899,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C22")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -5524,7 +5916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10360a00-2b50-43aa-ae62-4a0f94b44e2f")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR051"
 			(at 90.17 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5584,7 +5976,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR030")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -5602,7 +5994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11f2f7b1-8007-43c3-bebc-2e397ad2e563")
-		(property "Reference" "U6"
+		(property "Reference" "U8"
 			(at 105.41 147.3199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +6063,86 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "U6")
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 139.7 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1466f3d2-6f74-43e4-b504-2271cafb79e8")
+		(property "Reference" "#FLG05"
+			(at 139.7 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 139.7 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 139.7 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c2d0d4e-978a-4761-822b-6052fc961053")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -5688,7 +6159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "149d6af8-453e-44b6-8f86-d3dabcb146b3")
-		(property "Reference" "C11"
+		(property "Reference" "C34"
 			(at 94.996 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5752,15 +6223,15 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C11")
+					(reference "C34")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 205.74 43.18 180)
+		(lib_id "Device:C_Polarized")
+		(at 104.14 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5768,30 +6239,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1ff8fe36-c512-40a2-bec5-7fa6424bb915")
-		(property "Reference" "#PWR057"
-			(at 205.74 36.83 0)
-			(hide yes)
+		(uuid "1a16f8cd-f915-4537-b20a-c271702119b3")
+		(property "Reference" "C36"
+			(at 105.664 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GNDA"
-			(at 205.74 39.37 0)
+		(property "Value" "22u"
+			(at 105.41 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 43.18 0)
+			(at 105.1052 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5802,7 +6274,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 43.18 0)
+			(at 104.14 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 104.14 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0a133115-e6ae-4c89-9e67-5e6a5187db35")
+		)
+		(pin "1"
+			(uuid "25e648aa-2ad7-482b-be90-53adcc4f9000")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 199.39 43.18 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ff8fe36-c512-40a2-bec5-7fa6424bb915")
+		(property "Reference" "#PWR068"
+			(at 199.39 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 199.39 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5813,7 +6365,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 205.74 43.18 0)
+			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,7 +6381,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR057")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -5837,7 +6389,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 193.04 50.8 90)
+		(at 186.69 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5846,8 +6398,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20511335-9424-4a5a-aa1c-b0c6a3b5dffd")
-		(property "Reference" "R46"
-			(at 193.04 48.768 90)
+		(property "Reference" "R53"
+			(at 186.69 48.768 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5857,7 +6409,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 193.04 53.086 90)
+			(at 186.69 53.086 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5867,7 +6419,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 52.578 90)
+			(at 186.69 52.578 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5878,7 +6430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 50.8 0)
+			(at 186.69 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5889,7 +6441,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 193.04 50.8 0)
+			(at 186.69 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +6460,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R46")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -5925,7 +6477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24b9fc87-e7f0-47fe-b0da-ddea2a709654")
-		(property "Reference" "TP4"
+		(property "Reference" "TP3"
 			(at 115.316 128.778 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5987,7 +6539,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP4")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -5995,7 +6547,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 182.88 50.8 0)
+		(at 218.44 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6003,9 +6555,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "26540dad-4d98-4fb4-a2ac-ed1cb8a95d09")
-		(property "Reference" "TP5"
-			(at 183.896 47.498 0)
+		(uuid "260ff367-e431-4eee-9246-c632d5b7034e")
+		(property "Reference" "TP8"
+			(at 217.424 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6016,7 +6568,7 @@
 			)
 		)
 		(property "Value" "ALRT"
-			(at 185.42 48.7679 0)
+			(at 215.9 80.7721 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6028,7 +6580,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 50.8 0)
+			(at 213.36 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,7 +6591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 50.8 0)
+			(at 213.36 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6050,7 +6602,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 182.88 50.8 0)
+			(at 218.44 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6061,12 +6613,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf7735fa-0fec-461e-97f8-5b8663b587db")
+			(uuid "7b2169b0-66d8-4352-86d8-d5a7ebf5963e")
 		)
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP5")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -6084,7 +6636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2974029d-126e-42c6-931d-0b48d1b58f4c")
-		(property "Reference" "R45"
+		(property "Reference" "R56"
 			(at 274.32 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,7 +6700,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R45")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -6165,7 +6717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32fb38ac-134b-43ae-ae0e-dce8d63e3503")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR057"
 			(at 113.03 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6225,7 +6777,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR032")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -6242,7 +6794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34093a81-ed02-4571-b919-e8be2d7630cc")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR046"
 			(at 71.12 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6302,7 +6854,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR041")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -6319,7 +6871,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34d57b59-b6f2-4473-bf4b-2cb0626abe07")
-		(property "Reference" "TP9"
+		(property "Reference" "TP6"
 			(at 143.256 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6381,7 +6933,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP9")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -6389,7 +6941,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim")
-		(at 144.78 149.86 0)
+		(at 144.78 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6399,8 +6951,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35dbf23a-06c2-4711-8164-41f8e63be32d")
-		(property "Reference" "RV1"
-			(at 142.24 148.5899 0)
+		(property "Reference" "RV3"
+			(at 142.24 156.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6410,8 +6962,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "20k"
-			(at 142.24 151.1299 0)
+		(property "Value" "5k"
+			(at 142.24 158.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6422,7 +6974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 149.86 0)
+			(at 144.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6433,7 +6985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 149.86 0)
+			(at 144.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6444,7 +6996,7 @@
 			)
 		)
 		(property "Description" "Trim-potentiometer"
-			(at 144.78 149.86 0)
+			(at 144.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6455,7 +7007,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 144.78 149.86 0)
+			(at 144.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6466,7 +7018,7 @@
 			)
 		)
 		(property "Sim.Type" "POT"
-			(at 144.78 149.86 0)
+			(at 144.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6477,7 +7029,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 144.78 149.86 0)
+			(at 144.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6499,7 +7051,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "RV1")
+					(reference "RV3")
 					(unit 1)
 				)
 			)
@@ -6517,7 +7069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "388c2e73-8bb3-43d7-a190-e540cd59b259")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR040"
 			(at 44.45 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6577,7 +7129,86 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR024")
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 111.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b82c3ff-9401-416d-8126-e868af3d3810")
+		(property "Reference" "TP9"
+			(at 219.964 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ALRT"
+			(at 218.44 113.7921 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ca0bcac-2f48-46ac-b620-324119648847")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -6594,7 +7225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46c1a49f-d3e3-4796-a79d-2912f340c3a1")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR061"
 			(at 125.73 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -6654,7 +7285,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR046")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -6671,7 +7302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49de9683-620a-4004-a599-554ed852b144")
-		(property "Reference" "C5"
+		(property "Reference" "C27"
 			(at 58.42 84.328 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6682,7 +7313,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "1u"
 			(at 58.166 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +7366,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C5")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -6820,7 +7451,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 144.78 156.21 0)
+		(at 144.78 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6829,8 +7460,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c1ae833-6c4b-4a2c-9ba3-b54912d1055a")
-		(property "Reference" "#PWR047"
-			(at 144.78 162.56 0)
+		(property "Reference" "#PWR062"
+			(at 144.78 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6841,7 +7472,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 144.78 160.274 0)
+			(at 144.78 167.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6851,7 +7482,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 156.21 0)
+			(at 144.78 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6862,7 +7493,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 156.21 0)
+			(at 144.78 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6873,7 +7504,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 144.78 156.21 0)
+			(at 144.78 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6889,7 +7520,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR047")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -6906,7 +7537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d5a6a85-1504-40d1-bebe-13e866a012da")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR055"
 			(at 104.14 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6966,7 +7597,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR038")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -6974,7 +7605,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 217.17 73.66 0)
+		(at 207.01 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6984,8 +7615,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4efbba98-187c-46d2-b6a3-a5b7deaa2124")
-		(property "Reference" "D11"
-			(at 217.17 67.31 0)
+		(property "Reference" "D12"
+			(at 207.01 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6995,7 +7626,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 217.17 69.85 0)
+			(at 207.01 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7005,7 +7636,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 219.075 70.485 0)
+			(at 208.915 70.485 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7017,7 +7648,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 214.122 73.66 0)
+			(at 203.962 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7028,7 +7659,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 217.17 73.66 0)
+			(at 207.01 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,7 +7681,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "D11")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -7068,7 +7699,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52c84b73-45df-4c0d-b9fc-3c71de78136a")
-		(property "Reference" "U4"
+		(property "Reference" "U7"
 			(at 73.66 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7709,7 @@
 				)
 			)
 		)
-		(property "Value" "ISO1540"
+		(property "Value" "ISO1640BDR"
 			(at 73.66 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7148,7 +7779,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "U4")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -7165,7 +7796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53fe8671-4386-43c8-bb36-0e854db79d24")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR056"
 			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7225,15 +7856,15 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR039")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+5VA")
-		(at 224.79 71.12 0)
+		(lib_id "Device:R")
+		(at 144.78 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7241,30 +7872,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "59132d43-0b53-4750-af14-4be272f1cbfe")
-		(property "Reference" "#PWR056"
-			(at 224.79 74.93 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "586238d8-2b3f-49af-ad04-b01a37eb7a2b")
+		(property "Reference" "R50"
+			(at 147.32 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+5VA"
-			(at 224.282 67.31 0)
+		(property "Value" "7.5k"
+			(at 147.32 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 224.79 71.12 0)
+			(at 143.002 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7275,7 +7908,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.79 71.12 0)
+			(at 144.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 144.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a076eb86-0437-4c00-8bdc-dc5dca27cc8f")
+		)
+		(pin "2"
+			(uuid "fc24f764-3453-4d10-8a3f-5a5af4429b3c")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VA")
+		(at 214.63 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59132d43-0b53-4750-af14-4be272f1cbfe")
+		(property "Reference" "#PWR072"
+			(at 214.63 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 214.122 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7286,7 +7999,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 224.79 71.12 0)
+			(at 214.63 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,7 +8015,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR056")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -7319,7 +8032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a4297bd-d02f-4231-9bdf-8dce2d20c92b")
-		(property "Reference" "C10"
+		(property "Reference" "C30"
 			(at 79.756 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +8096,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C10")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -7391,7 +8104,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 107.95 0)
+		(at 189.23 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7400,8 +8113,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d755296-eb2c-4771-857a-7c7dc98d3b5c")
-		(property "Reference" "R52"
-			(at 195.834 107.95 90)
+		(property "Reference" "R55"
+			(at 186.944 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7411,7 +8124,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 200.406 107.95 90)
+			(at 191.516 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7421,7 +8134,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.342 107.95 90)
+			(at 187.452 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7432,7 +8145,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 107.95 0)
+			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7443,7 +8156,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 198.12 107.95 0)
+			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7462,7 +8175,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R52")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -7470,7 +8183,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 199.39 54.61 0)
+		(at 193.04 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7479,8 +8192,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6045069f-79e5-4a3b-ac7b-ed397187f307")
-		(property "Reference" "C19"
-			(at 200.406 52.578 0)
+		(property "Reference" "C38"
+			(at 194.056 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7491,7 +8204,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 200.406 56.896 0)
+			(at 194.056 56.896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7502,7 +8215,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.3552 58.42 0)
+			(at 194.0052 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7513,7 +8226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 54.61 0)
+			(at 193.04 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7524,7 +8237,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 199.39 54.61 0)
+			(at 193.04 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7543,7 +8256,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C19")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -7561,7 +8274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6164747a-6ce5-4809-9b7c-dc341dc2d3bb")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR060"
 			(at 119.38 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7622,7 +8335,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR044")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -7639,7 +8352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65a3f8b6-d646-4ebf-a464-bf5f00f3ecf8")
-		(property "Reference" "TP2"
+		(property "Reference" "TP4"
 			(at 131.826 22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7701,7 +8414,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP2")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -7718,7 +8431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67917f79-793b-4711-a5d7-90d77aced1a0")
-		(property "Reference" "C9"
+		(property "Reference" "C33"
 			(at 94.996 27.178 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7782,7 +8495,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C9")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -7790,7 +8503,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 213.36 45.72 0)
+		(at 207.01 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7800,8 +8513,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6960f1f5-ed41-45b1-bea2-0b6191def825")
-		(property "Reference" "D12"
-			(at 213.36 39.37 0)
+		(property "Reference" "D11"
+			(at 207.01 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7811,7 +8524,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 213.36 41.91 0)
+			(at 207.01 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7821,7 +8534,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 215.265 42.545 0)
+			(at 208.915 42.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7833,7 +8546,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 210.312 45.72 0)
+			(at 203.962 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7844,7 +8557,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 213.36 45.72 0)
+			(at 207.01 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7866,7 +8579,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "D12")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -7874,7 +8587,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 203.2 82.55 0)
+		(at 193.04 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7883,8 +8596,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7021487d-2f0b-427a-9826-104841f667fb")
-		(property "Reference" "C20"
-			(at 204.216 80.518 0)
+		(property "Reference" "C39"
+			(at 194.056 80.518 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7895,7 +8608,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 204.216 84.836 0)
+			(at 194.056 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7906,7 +8619,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.1652 86.36 0)
+			(at 194.0052 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7917,7 +8630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 82.55 0)
+			(at 193.04 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7928,7 +8641,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 203.2 82.55 0)
+			(at 193.04 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7947,7 +8660,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C20")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -7964,7 +8677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71501783-79e8-4c03-953c-10b4c53c6b0c")
-		(property "Reference" "C17"
+		(property "Reference" "C37"
 			(at 126.746 146.558 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8028,7 +8741,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C17")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -8045,7 +8758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72d31ccd-5837-423c-bddf-26172f60f58b")
-		(property "Reference" "C7"
+		(property "Reference" "C29"
 			(at 79.756 27.178 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8109,7 +8822,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C7")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -8126,7 +8839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ad5ebc5-07ec-4036-b49b-60bc124a671b")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR052"
 			(at 93.98 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8186,7 +8899,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR037")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -8283,7 +8996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d1242a0-13d1-4bfc-8650-c11b66c83bcc")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR048"
 			(at 78.74 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8343,7 +9056,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR035")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -8361,7 +9074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f52458d-4fcc-427c-907a-92db6e4171e0")
-		(property "Reference" "C6"
+		(property "Reference" "C32"
 			(at 88.9 84.328 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8372,7 +9085,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "1u"
 			(at 89.154 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8425,7 +9138,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C6")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -8443,7 +9156,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "802d78bc-2099-4f10-b349-07633083c7af")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR059"
 			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8503,7 +9216,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR031")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -8520,7 +9233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80fc83c7-ca15-4c75-ad99-6bc8c8052417")
-		(property "Reference" "C8"
+		(property "Reference" "C26"
 			(at 54.356 44.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8584,7 +9297,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C8")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -8602,7 +9315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8341e948-aa9d-4a65-890d-f0956ad2f415")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR043"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8662,7 +9375,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR026")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -8680,7 +9393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87462453-b5a0-4d27-9cd4-698b47040125")
-		(property "Reference" "U5"
+		(property "Reference" "U6"
 			(at 55.88 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8751,7 +9464,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "U5")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -8759,7 +9472,7 @@
 	)
 	(symbol
 		(lib_id "power:+5VA")
-		(at 199.39 71.12 0)
+		(at 189.23 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8768,8 +9481,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "892180a1-af2e-45b4-b36f-7e2acdfe6f92")
-		(property "Reference" "#PWR053"
-			(at 199.39 74.93 0)
+		(property "Reference" "#PWR063"
+			(at 189.23 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8780,7 +9493,7 @@
 			)
 		)
 		(property "Value" "+5VA"
-			(at 198.882 67.31 0)
+			(at 188.722 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8790,7 +9503,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 71.12 0)
+			(at 189.23 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8801,7 +9514,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 71.12 0)
+			(at 189.23 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8812,7 +9525,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 199.39 71.12 0)
+			(at 189.23 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8828,7 +9541,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR053")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -8836,7 +9549,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 209.55 71.12 180)
+		(at 199.39 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8845,8 +9558,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eb7e61a-17ab-469a-87e2-5f13b5318604")
-		(property "Reference" "#PWR055"
-			(at 209.55 64.77 0)
+		(property "Reference" "#PWR069"
+			(at 199.39 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,7 +9570,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 209.55 67.31 0)
+			(at 199.39 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8867,7 +9580,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 71.12 0)
+			(at 199.39 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +9591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 71.12 0)
+			(at 199.39 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8889,7 +9602,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 209.55 71.12 0)
+			(at 199.39 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8905,7 +9618,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR055")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -8913,7 +9626,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 201.93 119.38 0)
+		(at 193.04 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8922,8 +9635,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f5b6970-74ee-40c0-907f-369ee1e03cf8")
-		(property "Reference" "#PWR064"
-			(at 201.93 125.73 0)
+		(property "Reference" "#PWR067"
+			(at 193.04 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8934,7 +9647,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 201.93 123.444 0)
+			(at 193.04 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8945,7 +9658,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 119.38 0)
+			(at 193.04 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8956,7 +9669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 119.38 0)
+			(at 193.04 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8967,7 +9680,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 201.93 119.38 0)
+			(at 193.04 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8983,7 +9696,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR064")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -9001,7 +9714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "900c9131-5406-4c7c-8902-d9e7d4f12bb0")
-		(property "Reference" "R41"
+		(property "Reference" "R46"
 			(at 98.806 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9065,7 +9778,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R41")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -9082,7 +9795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91b422fc-dd34-4b6d-9244-b373af67779c")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR050"
 			(at 83.82 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -9142,169 +9855,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 104.14 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "93b894cb-3243-419d-9cef-0fa066f4fc2c")
-		(property "Reference" "C13"
-			(at 105.156 27.178 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u"
-			(at 105.156 31.496 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.1052 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 104.14 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9244c87e-ef00-43c3-9f9e-1d13a33a26d7")
-		)
-		(pin "1"
-			(uuid "18a8f788-79b2-4ff7-b67d-a8ea58f7419b")
-		)
-		(instances
-			(project "ECG-EOG-board"
-				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 104.14 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "962ccaab-f66f-423d-88eb-faabea6e03f4")
-		(property "Reference" "C12"
-			(at 105.156 55.118 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u"
-			(at 105.156 59.436 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.1052 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 104.14 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "534275aa-235c-4604-a29a-fe03d990ecaa")
-		)
-		(pin "1"
-			(uuid "0481283c-a501-434b-bf85-6f89c1fd9c61")
-		)
-		(instances
-			(project "ECG-EOG-board"
-				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C12")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -9402,7 +9953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96defba9-9044-4c11-a596-a6f642bec60b")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR041"
 			(at 53.34 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9462,7 +10013,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR025")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -9480,7 +10031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98fdcef8-9065-449a-8a92-4af3c4b28f00")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR037"
 			(at 31.75 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9540,7 +10091,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR022")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -9557,7 +10108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9baf0b8e-4148-4a0f-9eb6-1aa78d879dc5")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR038"
 			(at 39.37 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9617,7 +10168,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR043")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -9634,7 +10185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d366805-7b71-4c8f-8db5-9502ecfa9141")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR074"
 			(at 250.19 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9694,7 +10245,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR049")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -9702,7 +10253,7 @@
 	)
 	(symbol
 		(lib_id "power:+5VA")
-		(at 198.12 104.14 0)
+		(at 189.23 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9711,8 +10262,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f571ad6-32ba-400c-a85d-803c7a84f3a5")
-		(property "Reference" "#PWR063"
-			(at 198.12 107.95 0)
+		(property "Reference" "#PWR064"
+			(at 189.23 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9723,7 +10274,7 @@
 			)
 		)
 		(property "Value" "+5VA"
-			(at 197.612 100.33 0)
+			(at 188.722 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9733,7 +10284,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 104.14 0)
+			(at 189.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9744,7 +10295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 104.14 0)
+			(at 189.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9755,7 +10306,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5VA\""
-			(at 198.12 104.14 0)
+			(at 189.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9771,7 +10322,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR063")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -9788,7 +10339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0123674-13ec-4925-bf25-bd8c9e082bff")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR058"
 			(at 113.03 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9848,7 +10399,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR033")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -9865,7 +10416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a09ab5d1-821c-498a-aebd-d0ef0de50b7c")
-		(property "Reference" "TP8"
+		(property "Reference" "TP7"
 			(at 153.416 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9927,7 +10478,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP8")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -9945,7 +10496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2662e0b-89e9-46a4-9906-157c7d358361")
-		(property "Reference" "R42"
+		(property "Reference" "R48"
 			(at 106.426 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10009,7 +10560,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R42")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -10027,7 +10578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6b410b8-6599-4bbc-98e3-1a9f79f9a8c6")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR045"
 			(at 63.5 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10087,7 +10638,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR028")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -10095,7 +10646,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 203.2 86.36 0)
+		(at 193.04 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10104,8 +10655,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abeac79b-6c1f-472f-a246-dec0bcb260b4")
-		(property "Reference" "#PWR054"
-			(at 203.2 92.71 0)
+		(property "Reference" "#PWR066"
+			(at 193.04 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10116,7 +10667,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 203.2 90.17 0)
+			(at 193.04 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10126,7 +10677,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 86.36 0)
+			(at 193.04 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10137,7 +10688,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 86.36 0)
+			(at 193.04 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10148,7 +10699,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 203.2 86.36 0)
+			(at 193.04 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10164,7 +10715,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR054")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -10172,7 +10723,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 193.04 78.74 90)
+		(at 182.88 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10181,8 +10732,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b20c6aa1-975b-4fd8-885c-9d1c046501a1")
-		(property "Reference" "R47"
-			(at 193.04 76.708 90)
+		(property "Reference" "R51"
+			(at 182.88 76.708 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10192,7 +10743,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 193.04 81.026 90)
+			(at 182.88 81.026 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10202,7 +10753,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 80.518 90)
+			(at 182.88 80.518 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10213,7 +10764,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 78.74 0)
+			(at 182.88 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10224,7 +10775,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 193.04 78.74 0)
+			(at 182.88 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10243,15 +10794,15 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R47")
+					(reference "R51")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 191.77 111.76 90)
+		(lib_id "Device:C_Polarized")
+		(at 104.14 29.21 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10259,29 +10810,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c033c09c-c9a4-4e6b-b9a6-28d31fd652e4")
-		(property "Reference" "R51"
-			(at 191.77 109.728 90)
+		(uuid "b321d693-7999-454d-b9e4-3a2d565bf8ae")
+		(property "Reference" "C35"
+			(at 109.982 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 191.77 114.046 90)
+		(property "Value" "22u"
+			(at 109.728 26.924 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 113.538 90)
+			(at 103.1748 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10292,7 +10845,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 111.76 0)
+			(at 104.14 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 104.14 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ceb4b7f7-0428-4f24-9d6d-dcab0cf6251e")
+		)
+		(pin "1"
+			(uuid "b16c1a6a-b89e-4b80-b1c7-84e3635f0fe4")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 182.88 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c033c09c-c9a4-4e6b-b9a6-28d31fd652e4")
+		(property "Reference" "R52"
+			(at 182.88 109.728 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 182.88 114.046 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10303,7 +10935,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 191.77 111.76 0)
+			(at 182.88 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10322,7 +10954,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R51")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -10340,7 +10972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2378d8a-9a38-419b-b8c8-d7fad6319580")
-		(property "Reference" "R43"
+		(property "Reference" "R47"
 			(at 105.41 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10404,7 +11036,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R43")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -10422,7 +11054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c94eaed7-679a-4aef-b58d-062b660f5bf7")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR077"
 			(at 271.78 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10482,7 +11114,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR048")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -10583,7 +11215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf9930cb-ce37-4c1e-bb38-2c812905d2c2")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR076"
 			(at 262.89 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10643,7 +11275,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR050")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -10660,7 +11292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3616d7d-cfb5-48e3-bb2d-1f34e2bcdb22")
-		(property "Reference" "R40"
+		(property "Reference" "R45"
 			(at 48.514 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10724,7 +11356,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R40")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -10742,7 +11374,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d61246f9-f050-42d3-85c2-c81d4ba47aea")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR044"
 			(at 54.61 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10803,7 +11435,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR027")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -10811,7 +11443,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 208.28 104.14 180)
+		(at 199.39 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10820,8 +11452,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db75775b-a3dc-4f15-8a1d-977b4c13114c")
-		(property "Reference" "#PWR065"
-			(at 208.28 97.79 0)
+		(property "Reference" "#PWR070"
+			(at 199.39 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10832,7 +11464,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 208.28 100.33 0)
+			(at 199.39 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10842,7 +11474,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 104.14 0)
+			(at 199.39 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,7 +11485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 104.14 0)
+			(at 199.39 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10864,7 +11496,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 208.28 104.14 0)
+			(at 199.39 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10880,15 +11512,15 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR065")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
-		(at 199.39 58.42 0)
+		(lib_id "power:PWR_FLAG")
+		(at 48.26 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10896,9 +11528,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e58fa0ff-0334-45dc-a50e-b84cc9247690")
-		(property "Reference" "#PWR052"
-			(at 199.39 64.77 0)
+		(fields_autoplaced yes)
+		(uuid "e1c42ee3-35d3-4716-85e2-69914f2c6e9d")
+		(property "Reference" "#FLG06"
+			(at 48.26 31.115 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10908,8 +11541,9 @@
 				)
 			)
 		)
-		(property "Value" "GNDA"
-			(at 199.39 62.484 0)
+		(property "Value" "PWR_FLAG"
+			(at 48.26 27.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10919,7 +11553,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 58.42 0)
+			(at 48.26 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10930,7 +11564,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 58.42 0)
+			(at 48.26 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 48.26 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3469ebf9-d524-419e-9ed4-2e6de469deb9")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 193.04 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e58fa0ff-0334-45dc-a50e-b84cc9247690")
+		(property "Reference" "#PWR065"
+			(at 193.04 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 193.04 62.484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10941,7 +11652,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 199.39 58.42 0)
+			(at 193.04 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10957,7 +11668,86 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR052")
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 222.25 50.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8aa36cc-7e22-4652-922a-0101b98bd397")
+		(property "Reference" "TP10"
+			(at 221.234 54.102 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ALRT"
+			(at 219.71 52.8321 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 222.25 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b678d089-06da-46bc-9a4f-e827da9762a8")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -10975,7 +11765,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eda98eab-7250-421c-bb94-07388bb81041")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR075"
 			(at 259.08 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -11035,7 +11825,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR051")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -11053,7 +11843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee5831b9-5be9-4a26-8eeb-519b2cd36578")
-		(property "Reference" "U7"
+		(property "Reference" "U9"
 			(at 252.3333 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11141,7 +11931,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "U7")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -11158,7 +11948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "effc758f-787b-4edd-9f5a-0208b50756bb")
-		(property "Reference" "R39"
+		(property "Reference" "R44"
 			(at 40.894 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11222,7 +12012,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R39")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -11239,7 +12029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f027e181-c32d-46e8-b415-3934852d455f")
-		(property "Reference" "R44"
+		(property "Reference" "R49"
 			(at 135.89 141.478 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11301,7 +12091,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "R44")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -11318,7 +12108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0372493-5482-40a5-bf32-d723b4e0b6ab")
-		(property "Reference" "TP3"
+		(property "Reference" "TP5"
 			(at 131.826 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11380,7 +12170,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP3")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -11418,7 +12208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RS3K0512DH3"
+		(property "Footprint" "PSU_12V:RS3K0512DH3"
 			(at 22.86 -49.2 0)
 			(hide yes)
 			(show_name no)
@@ -11554,7 +12344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3809d2e-36be-4ccc-9cb1-7022a2c79fe8")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR049"
 			(at 82.55 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -11614,7 +12404,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR040")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -11631,7 +12421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f395e472-8c67-40ce-a3a4-b2e2105dc861")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR047"
 			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11691,7 +12481,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR036")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -11708,7 +12498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f569b546-9910-4898-97c3-c0507070cb11")
-		(property "Reference" "TP1"
+		(property "Reference" "TP11"
 			(at 266.446 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11770,7 +12560,86 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "TP1")
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 139.7 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8cbe624-e4da-4d4c-bd70-2a337cef76e3")
+		(property "Reference" "#FLG04"
+			(at 139.7 23.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 139.7 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "936c0e79-149e-4bc8-9233-12bf2129eede")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -11787,7 +12656,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa2e875b-9a24-4ece-a8e1-6d5a51593dd8")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR054"
 			(at 102.87 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11847,7 +12716,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR045")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -11864,7 +12733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fac2a4f2-f7d7-4e8d-9606-7486e7fac275")
-		(property "Reference" "C15"
+		(property "Reference" "C28"
 			(at 72.136 136.398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11928,7 +12797,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C15")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -11936,7 +12805,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SMAJ15A")
-		(at 113.03 29.21 270)
+		(at 113.03 29.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11954,7 +12823,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "SMAJ15A"
@@ -11965,11 +12834,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 107.95 29.21 0)
+			(at 118.11 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11980,7 +12849,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 113.03 27.94 0)
+			(at 113.03 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12028,7 +12897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc4354f7-b9cf-441a-8e44-74457158069c")
-		(property "Reference" "C18"
+		(property "Reference" "C41"
 			(at 258.064 66.548 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12039,7 +12908,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "1u"
 			(at 258.064 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12092,7 +12961,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "C18")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -12109,7 +12978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffef2d94-51e8-42bc-84f9-352e76c65ba0")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR053"
 			(at 93.98 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -12169,7 +13038,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
-					(reference "#PWR034")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)

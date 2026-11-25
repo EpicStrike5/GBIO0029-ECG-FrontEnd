@@ -5,7 +5,7 @@
 	(uuid "a82bd10b-39cf-4e13-890e-43f54d6bb97d")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Screw_Terminal_01x03"
+		(symbol "Connector:Conn_01x01_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Screw_Terminal_01x03"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x01, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -68,7 +68,17 @@
 					)
 				)
 			)
-			(property "ki_keywords" "screw terminal"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +89,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,115 +100,22 @@
 					)
 				)
 			)
-			(symbol "Screw_Terminal_01x03_1_1"
+			(symbol "Conn_01x01_Pin_1_1"
 				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
+					(start 0.8636 0.127)
+					(end 0 -0.127)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type outline)
 					)
 				)
 				(polyline
 					(pts
-						(xy -0.5334 2.8702) (xy 0.3302 2.032)
+						(xy 1.27 0) (xy 0.8636 0)
 					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 3.048) (xy 0.508 2.2098)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 0.508) (xy 0.508 -0.3302)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -208,7 +125,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at 5.08 0 180)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -225,49 +142,33 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
 	)
 	(wire
 		(pts
-			(xy 57.15 27.94) (xy 66.04 27.94)
+			(xy 120.65 100.33) (xy 120.65 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0103f824-d373-42b0-9e26-f9ec5f3bc092")
+	)
+	(wire
+		(pts
+			(xy 196.85 105.41) (xy 196.85 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c6f9ae-84e3-43a8-8dc7-8aff121b55ac")
+	)
+	(wire
+		(pts
+			(xy 92.71 43.18) (xy 101.6 43.18)
 		)
 		(stroke
 			(width 0)
@@ -277,7 +178,17 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 30.48) (xy 66.04 30.48)
+			(xy 196.85 50.8) (xy 114.3 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b56719f-b04c-4e25-9ca6-137dadb6c2fd")
+	)
+	(wire
+		(pts
+			(xy 92.71 45.72) (xy 101.6 45.72)
 		)
 		(stroke
 			(width 0)
@@ -287,7 +198,77 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 25.4) (xy 66.04 25.4)
+			(xy 76.2 118.11) (xy 96.52 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aab86ed-97b0-4fc9-9f25-7ea7ccea060c")
+	)
+	(wire
+		(pts
+			(xy 115.57 118.11) (xy 124.46 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b71f54e-b594-43e1-8f2a-4c0cdb7ae118")
+	)
+	(wire
+		(pts
+			(xy 165.1 120.65) (xy 172.72 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0385276-fcfd-46ba-a014-bbb60412cbbd")
+	)
+	(wire
+		(pts
+			(xy 115.57 110.49) (xy 124.46 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8beff57-5c84-4d9a-b1e0-f91056a5f958")
+	)
+	(wire
+		(pts
+			(xy 115.57 123.19) (xy 124.46 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4377f61-635a-4104-854b-33814c17ff69")
+	)
+	(wire
+		(pts
+			(xy 189.23 105.41) (xy 189.23 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f09dcd-ce46-4a6e-8fb9-b4485150e69f")
+	)
+	(wire
+		(pts
+			(xy 189.23 55.88) (xy 114.3 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37d9d84-2e2d-4f75-9e60-791d92f78f1f")
+	)
+	(wire
+		(pts
+			(xy 92.71 40.64) (xy 101.6 40.64)
 		)
 		(stroke
 			(width 0)
@@ -295,9 +276,59 @@
 		)
 		(uuid "eaefde3e-a203-42e4-a263-8f7cc8dd239f")
 	)
+	(wire
+		(pts
+			(xy 193.04 53.34) (xy 114.3 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec1dc675-38a0-48e3-8769-7a7616173996")
+	)
+	(wire
+		(pts
+			(xy 124.46 107.95) (xy 120.65 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd56b99-2898-4c32-8eff-0a284be46ac5")
+	)
+	(wire
+		(pts
+			(xy 76.2 100.33) (xy 120.65 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0a0622f-0739-4a24-9614-9ddaa8f23cac")
+	)
+	(wire
+		(pts
+			(xy 193.04 105.41) (xy 193.04 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f76c0c68-870c-4ced-839f-1730ea46f7d4")
+	)
+	(wire
+		(pts
+			(xy 76.2 123.19) (xy 96.52 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a56cde-d53e-4e41-9d7f-4bfaa51ce503")
+	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 41.91 105.41 180)
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 71.12 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -305,10 +336,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d3d0c99-aec2-467a-83ca-cb56984af51e")
-		(property "Reference" "J1"
-			(at 41.91 96.52 0)
+		(uuid "07274358-24a6-49ab-977a-91098aa8cab4")
+		(property "Reference" "J2"
+			(at 75.184 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -317,8 +347,8 @@
 				)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x03"
-			(at 41.91 99.06 0)
+		(property "Value" "Right_Arm"
+			(at 65.786 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -328,7 +358,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 105.41 0)
+			(at 71.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -339,7 +369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 105.41 0)
+			(at 71.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -349,8 +379,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 41.91 105.41 0)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 71.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -361,13 +391,159 @@
 			)
 		)
 		(pin "1"
-			(uuid "b634a880-cf26-4760-9f05-e706bb9b3de2")
+			(uuid "9ff28d9d-16ff-48f1-87fe-9bb9f97e3a28")
 		)
-		(pin "3"
-			(uuid "9cdea2ca-4648-4552-b379-58137f4c55f3")
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
+					(reference "J2")
+					(unit 1)
+				)
+			)
 		)
-		(pin "2"
-			(uuid "beb666ff-7d9c-4ef7-bf18-59fbfd63a737")
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 71.12 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "728f583c-c97c-4e04-871e-d1635a930a41")
+		(property "Reference" "J3"
+			(at 75.184 124.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Left_Arm"
+			(at 66.548 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 71.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce917dad-8aba-4fc7-9867-e9c1e509a190")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 71.12 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e77fd46-72bf-4f57-b680-a3e656e9f296")
+		(property "Reference" "J1"
+			(at 75.438 101.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Left_Leg"
+			(at 66.548 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 71.12 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1fb3fbc8-412b-46b1-99ef-73c64ebc61e6")
 		)
 		(instances
 			(project "ECG-EOG-board"
@@ -379,7 +555,7 @@
 		)
 	)
 	(sheet
-		(at 19.05 20.32)
+		(at 54.61 35.56)
 		(size 38.1 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -395,7 +571,7 @@
 		)
 		(uuid "00f0c479-a66b-4740-b327-b136bf98faa4")
 		(property "Sheetname" "Digital_Part"
-			(at 19.05 19.6084 0)
+			(at 54.61 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -406,7 +582,7 @@
 			)
 		)
 		(property "Sheetfile" "Digital_Part.kicad_sch"
-			(at 19.05 53.9246 0)
+			(at 54.61 69.1646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -417,7 +593,7 @@
 			)
 		)
 		(pin "V_CTRL" output
-			(at 57.15 25.4 0)
+			(at 92.71 40.64 0)
 			(uuid "33519a4d-4984-4947-90c2-44d2a181aa81")
 			(effects
 				(font
@@ -427,7 +603,7 @@
 			)
 		)
 		(pin "I2C_SCL" output
-			(at 57.15 27.94 0)
+			(at 92.71 43.18 0)
 			(uuid "53482cd8-efca-46b5-94a7-400a9f839325")
 			(effects
 				(font
@@ -437,7 +613,7 @@
 			)
 		)
 		(pin "I2C_SDA" output
-			(at 57.15 30.48 0)
+			(at 92.71 45.72 0)
 			(uuid "695fe4a4-f36d-4c94-b665-d91c70ba93bc")
 			(effects
 				(font
@@ -455,8 +631,94 @@
 		)
 	)
 	(sheet
-		(at 117.856 151.384)
-		(size 40.64 34.29)
+		(at 172.72 105.41)
+		(size 33.02 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2413b680-9a3d-45c8-899d-b80c94e3d1e5")
+		(property "Sheetname" "Filter_Stage"
+			(at 172.72 104.6984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Filter_Stage.kicad_sch"
+			(at 172.72 139.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A_OUT" output
+			(at 189.23 105.41 90)
+			(uuid "2cc2839f-440c-4482-ae84-f56789349e96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "INA_OUT" input
+			(at 172.72 120.65 180)
+			(uuid "4e88abba-9710-48e6-b0ee-0d5241592568")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B2_OUT" output
+			(at 193.04 105.41 90)
+			(uuid "d89a1088-79ae-42d9-89c3-3e0636dbc0dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLT_OUT" output
+			(at 196.85 105.41 90)
+			(uuid "715b9729-3255-4f8b-8dee-6ec61125eff5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 124.46 105.41)
+		(size 40.64 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -470,8 +732,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "45b62fa9-8fad-42ac-9c00-f02250bab916")
-		(property "Sheetname" "INA"
-			(at 117.856 150.6724 0)
+		(property "Sheetname" "INA_RLD"
+			(at 124.46 104.6984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -481,8 +743,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "INA.kicad_sch"
-			(at 117.856 186.2586 0)
+		(property "Sheetfile" "INA_RLD.kicad_sch"
+			(at 124.46 139.5226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -490,6 +752,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BOOT" input
+			(at 124.46 110.49 180)
+			(uuid "87b37f17-c5d1-4100-9b1f-d9816b2ea4ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN+" input
+			(at 124.46 118.11 180)
+			(uuid "b5bbe8ff-8ff6-4e67-a5fa-b7f52f2a9620")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN-" input
+			(at 124.46 123.19 180)
+			(uuid "5ddea8ed-6d47-4c87-b94d-431a4f428c13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INA_OUT" output
+			(at 165.1 120.65 0)
+			(uuid "9e1d0f87-512a-4f75-b4d8-247702367733")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Left_Leg" output
+			(at 124.46 107.95 180)
+			(uuid "1de423cf-771f-4471-b9b6-b2f4c9bc49c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -501,99 +813,7 @@
 		)
 	)
 	(sheet
-		(at 208.28 101.6)
-		(size 40.64 34.29)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "73d8d687-fd7a-41c0-812f-4a8a44c88908")
-		(property "Sheetname" "RLD1"
-			(at 208.28 100.8884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "RLD.kicad_sch"
-			(at 208.28 136.4746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ECG-EOG-board"
-				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 208.28 49.53)
-		(size 40.64 34.29)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8d362e79-5197-43db-8173-4159292bf66c")
-		(property "Sheetname" "RLD2"
-			(at 208.28 48.8184 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "RLD.kicad_sch"
-			(at 208.28 84.4046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ECG-EOG-board"
-				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
-					(page "8")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 66.04 20.32)
+		(at 101.6 35.56)
 		(size 12.7 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -609,7 +829,7 @@
 		)
 		(uuid "9dcf53e8-7283-4241-9703-58bf6e3cf4b9")
 		(property "Sheetname" "Analog_interface"
-			(at 66.04 19.6084 0)
+			(at 101.6 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -620,7 +840,7 @@
 			)
 		)
 		(property "Sheetfile" "Analog_interface.kicad_sch"
-			(at 66.04 53.6706 0)
+			(at 101.6 68.9106 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -631,7 +851,7 @@
 			)
 		)
 		(pin "V_CTRL" input
-			(at 66.04 25.4 180)
+			(at 101.6 40.64 180)
 			(uuid "6bf40e84-c09d-4659-ac87-4c7ed918f149")
 			(effects
 				(font
@@ -641,7 +861,7 @@
 			)
 		)
 		(pin "I2C_SCL" input
-			(at 66.04 27.94 180)
+			(at 101.6 43.18 180)
 			(uuid "1125be46-c8c8-4585-aa25-ae274e7e4d99")
 			(effects
 				(font
@@ -651,7 +871,7 @@
 			)
 		)
 		(pin "I2C_SDA" input
-			(at 66.04 30.48 180)
+			(at 101.6 45.72 180)
 			(uuid "7061da19-1593-4ba6-a0f0-5b7da793fe24")
 			(effects
 				(font
@@ -660,9 +880,9 @@
 				(justify left)
 			)
 		)
-		(pin "SCL_ISO" output
-			(at 78.74 34.29 0)
-			(uuid "de580e18-4ad1-4501-86be-9c0b24469815")
+		(pin "A_OUT" input
+			(at 114.3 55.88 0)
+			(uuid "0d84a438-39e5-422c-8052-a907046e01dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -670,9 +890,19 @@
 				(justify right)
 			)
 		)
-		(pin "SDA_ISO" output
-			(at 78.74 36.83 0)
-			(uuid "d9af8061-8f4e-4b65-8423-a0bda04174f7")
+		(pin "B2_OUT" input
+			(at 114.3 53.34 0)
+			(uuid "0f0f4252-0722-4408-907a-56fadd6f1add")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLT_OUT" input
+			(at 114.3 50.8 0)
+			(uuid "2ff0d14c-1694-4c0d-9c00-e9f743d789ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -689,8 +919,8 @@
 		)
 	)
 	(sheet
-		(at 64.77 89.662)
-		(size 40.64 34.29)
+		(at 96.52 104.14)
+		(size 19.05 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -705,7 +935,7 @@
 		)
 		(uuid "e3b9655a-1590-4f87-98f8-2ddb5afd956b")
 		(property "Sheetname" "EMI"
-			(at 64.77 88.9504 0)
+			(at 96.52 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -716,7 +946,7 @@
 			)
 		)
 		(property "Sheetfile" "EMI.kicad_sch"
-			(at 64.77 124.5366 0)
+			(at 96.52 139.0146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -724,58 +954,62 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BOOT" output
+			(at 115.57 110.49 0)
+			(uuid "0ac6e1be-06af-4bd8-bf7a-ae8aab83a36c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN+" output
+			(at 115.57 118.11 0)
+			(uuid "e2874082-8928-41d5-bcb4-676500bf10ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN-" output
+			(at 115.57 123.19 0)
+			(uuid "eab51901-0bdb-4ce9-af4b-05bbded9de16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Left_arm" input
+			(at 96.52 123.19 180)
+			(uuid "ca1cf649-5676-463e-8b3a-dc0cc862c0ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Right_arm" input
+			(at 96.52 118.11 180)
+			(uuid "088a9c81-82b9-4a7b-a0cf-9304dba830ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
 					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 142.24 101.6)
-		(size 40.64 34.29)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f208b971-018a-4d93-ada1-1f904e197a33")
-		(property "Sheetname" "RLD"
-			(at 142.24 100.8884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "RLD.kicad_sch"
-			(at 142.24 136.4746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ECG-EOG-board"
-				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d"
-					(page "6")
 				)
 			)
 		)

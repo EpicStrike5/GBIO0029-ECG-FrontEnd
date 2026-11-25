@@ -634,7 +634,7 @@
         "uuid": "a82bd10b-39cf-4e13-890e-43f54d6bb97d"
       }
     ],
-    "used_designators": "J1,C4,C21,C23-25",
+    "used_designators": "#FLG1-6,R1-56,J1-4,C1-41,#PWR1-77,D1-13,U1-9,TP1-11,RV1-3,L1-2,PS1,Q1-4,SW1-2",
     "variants": []
   },
   "sheets": [
@@ -647,24 +647,16 @@
       "Digital_Part"
     ],
     [
+      "2413b680-9a3d-45c8-899d-b80c94e3d1e5",
+      "Filter_Stage"
+    ],
+    [
       "e3b9655a-1590-4f87-98f8-2ddb5afd956b",
       "EMI"
     ],
     [
       "45b62fa9-8fad-42ac-9c00-f02250bab916",
-      "INA"
-    ],
-    [
-      "f208b971-018a-4d93-ada1-1f904e197a33",
-      "RLD"
-    ],
-    [
-      "73d8d687-fd7a-41c0-812f-4a8a44c88908",
-      "RLD1"
-    ],
-    [
-      "8d362e79-5197-43db-8173-4159292bf66c",
-      "RLD2"
+      "INA_RLD"
     ],
     [
       "9dcf53e8-7283-4241-9703-58bf6e3cf4b9",
