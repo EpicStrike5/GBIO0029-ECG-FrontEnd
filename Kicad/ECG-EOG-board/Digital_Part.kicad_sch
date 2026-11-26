@@ -50500,7 +50500,17 @@
 		)
 		(uuid "2b109f2e-6478-455b-a752-949443de15ad")
 	)
-	(label "OUT_WEB"
+	(label "OUT_I2C"
+		(at 39.37 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3802518c-6431-4900-b172-06e937732a28")
+	)
+	(label "BTN_DCDC"
 		(at 39.37 64.77 180)
 		(effects
 			(font
@@ -50508,7 +50518,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "413918c5-2338-4228-88ca-e68525348a8a")
+		(uuid "457776ff-38d8-43a5-b6dc-a8fe56d0443d")
 	)
 	(label "BTN_Type"
 		(at 39.37 41.91 180)
@@ -50560,16 +50570,6 @@
 		)
 		(uuid "6e4d7959-e3f6-45f2-ae07-d6a701234327")
 	)
-	(label "BTN_DCDC"
-		(at 39.37 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "839063c3-680d-47b8-a896-c598d740a166")
-	)
 	(label "OLED_CS"
 		(at 86.36 64.77 0)
 		(effects
@@ -50599,26 +50599,6 @@
 			(justify left bottom)
 		)
 		(uuid "98bbb24a-2093-4169-995b-aabf4deeff93")
-	)
-	(label "OUT_I2C"
-		(at 39.37 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a36b034a-ee4f-4f20-937d-12b238862d91")
-	)
-	(label "OUT_DC-EN"
-		(at 39.37 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a54e7cf7-b5f8-416c-ba55-8661cd517a3c")
 	)
 	(label "BTN_Type"
 		(at 215.9 105.41 180)
@@ -50650,6 +50630,16 @@
 		)
 		(uuid "b1969649-db1c-4664-9c52-9140e638b380")
 	)
+	(label "OUT_DC-EN"
+		(at 39.37 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b375d84c-9a57-4e99-91ef-69ea00b173bd")
+	)
 	(label "OLED_SCK"
 		(at 195.58 55.88 180)
 		(effects
@@ -50669,6 +50659,16 @@
 			(justify right bottom)
 		)
 		(uuid "dd2e9152-cf10-4cd8-bc0f-d0cb20a454f8")
+	)
+	(label "OUT_WEB"
+		(at 39.37 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ed49761a-1490-4149-8a49-7b5790f17021")
 	)
 	(hierarchical_label "V_CTRL"
 		(shape output)
