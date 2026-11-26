@@ -2256,7 +2256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "009330df-3b44-46a8-9c2c-3eaf4fbb0759")
-		(property "Reference" "C16"
+		(property "Reference" "C17"
 			(at 138.43 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2278,7 +2278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 135.5852 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2320,7 +2320,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "C16")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -2338,7 +2338,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ec8f568-1f2b-4bae-8795-32be71567df4")
-		(property "Reference" "C19"
+		(property "Reference" "C20"
 			(at 226.06 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2360,7 +2360,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 223.2152 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2402,7 +2402,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "C19")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -2419,7 +2419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43b37431-621c-4d99-a4f2-2f1dda605b07")
-		(property "Reference" "R34"
+		(property "Reference" "R35"
 			(at 163.83 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2439,7 +2439,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 163.83 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -2481,7 +2481,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "R34")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -2498,7 +2498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "444c8528-fdcd-415d-880d-f18834c329a3")
-		(property "Reference" "R33"
+		(property "Reference" "R34"
 			(at 120.65 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2518,7 +2518,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 120.65 103.378 90)
 			(hide yes)
 			(show_name no)
@@ -2560,7 +2560,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "R33")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -2660,7 +2660,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61cc3914-a9fd-41fe-8ca2-9ab7bfd2339c")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR036"
 			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2721,7 +2721,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "#PWR032")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -2739,7 +2739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b6dbc44-be71-4f97-9b3d-773a1cb92063")
-		(property "Reference" "C17"
+		(property "Reference" "C18"
 			(at 198.12 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2761,7 +2761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 195.2752 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2803,7 +2803,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "C17")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -2903,7 +2903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f8e9a21-d964-461b-8e53-ea980e2daa28")
-		(property "Reference" "R32"
+		(property "Reference" "R33"
 			(at 120.65 71.374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2923,7 +2923,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 120.65 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -2965,7 +2965,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "R32")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -3065,7 +3065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcdcd84f-f658-487c-9662-5a1b936dedd0")
-		(property "Reference" "C18"
+		(property "Reference" "C19"
 			(at 198.12 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3087,7 +3087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 195.2752 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3129,7 +3129,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "C18")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -3146,7 +3146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5a49eb1-3257-4415-9051-22098ad628f6")
-		(property "Reference" "R35"
+		(property "Reference" "R36"
 			(at 163.83 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +3166,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 163.83 103.378 90)
 			(hide yes)
 			(show_name no)
@@ -3208,7 +3208,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "R35")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -3226,7 +3226,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfff1b4c-243a-42e3-b43a-dfca41710806")
-		(property "Reference" "C15"
+		(property "Reference" "C16"
 			(at 138.43 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3248,7 +3248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 135.5852 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3290,7 +3290,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/e3b9655a-1590-4f87-98f8-2ddb5afd956b"
-					(reference "C15")
+					(reference "C16")
 					(unit 1)
 				)
 			)

@@ -1062,12 +1062,6 @@
 		(uuid "098c4d15-4196-466e-81cd-27cd78866def")
 	)
 	(junction
-		(at 143.51 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1077da89-6de3-41de-8b5c-ac6cffdaf5b2")
-	)
-	(junction
 		(at 147.32 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1090,6 +1084,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "350504d6-8083-47fb-8a39-41755d352d94")
+	)
+	(junction
+		(at 143.51 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ac2924e-d02e-4311-983f-5a97c257442c")
+	)
+	(junction
+		(at 220.98 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c8688d5-1a45-4439-ba01-be3862c25897")
 	)
 	(junction
 		(at 170.18 59.69)
@@ -1140,12 +1146,6 @@
 		(uuid "7b0d5f0a-797e-46ac-bc3c-767f92dbcb81")
 	)
 	(junction
-		(at 220.98 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b904270-ba07-4c6f-ac6c-f4f2ac2e91fa")
-	)
-	(junction
 		(at 214.63 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1164,10 +1164,10 @@
 		(uuid "a52964cf-aa43-484e-b655-b732b8d84fe8")
 	)
 	(junction
-		(at 143.51 152.4)
+		(at 220.98 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a93fc592-b23b-460a-86b5-c1c9c9d3df89")
+		(uuid "a9255d43-b1ec-464c-9ef8-3299ec6f61eb")
 	)
 	(junction
 		(at 69.85 113.03)
@@ -1188,16 +1188,16 @@
 		(uuid "b58bc8ed-c282-42d4-b4fa-0a5e7401e469")
 	)
 	(junction
-		(at 220.98 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc9a13da-1025-4935-b639-efe8583bbf56")
-	)
-	(junction
 		(at 33.02 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c30255da-a092-4c34-bae4-7f5cb528da01")
+	)
+	(junction
+		(at 143.51 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c41541e3-7fee-4da2-ac1c-29cc92cb498b")
 	)
 	(junction
 		(at 176.53 140.97)
@@ -1275,13 +1275,13 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 99.06) (xy 220.98 96.52)
+			(xy 220.98 105.41) (xy 220.98 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05e332ca-70c6-435b-8c44-7ab13e2f0899")
+		(uuid "07e5b30b-23e9-40eb-8c67-e554002c2209")
 	)
 	(wire
 		(pts
@@ -1322,16 +1322,6 @@
 			(type default)
 		)
 		(uuid "17d3712e-3981-4b6b-bfd1-ddcc13f71d2b")
-	)
-	(wire
-		(pts
-			(xy 143.51 152.4) (xy 143.51 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f3eb476-9be6-42fb-997f-c25b450da69f")
 	)
 	(wire
 		(pts
@@ -1395,16 +1385,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 138.43) (xy 156.21 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2632f8c8-c0b6-4a2c-af08-3593f2217e76")
-	)
-	(wire
-		(pts
 			(xy 33.02 20.32) (xy 43.18 20.32)
 		)
 		(stroke
@@ -1432,16 +1412,6 @@
 			(type default)
 		)
 		(uuid "28d5d8db-ee62-4bae-b491-366d2d4ad0f2")
-	)
-	(wire
-		(pts
-			(xy 69.85 152.4) (xy 143.51 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29790b36-3b90-4c23-bf0e-65f508a0bc07")
 	)
 	(wire
 		(pts
@@ -1535,6 +1505,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 138.43) (xy 156.21 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44b2d171-7948-4c4e-a245-406ec6ac1b58")
+	)
+	(wire
+		(pts
 			(xy 49.53 113.03) (xy 49.53 123.19)
 		)
 		(stroke
@@ -1605,6 +1585,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 147.32) (xy 143.51 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "498495db-38f5-40ab-8bfc-bcf635407d20")
+	)
+	(wire
+		(pts
 			(xy 33.02 27.94) (xy 33.02 29.21)
 		)
 		(stroke
@@ -1642,16 +1632,6 @@
 			(type default)
 		)
 		(uuid "4ec99407-86b0-4577-bfd1-6dd36afd591c")
-	)
-	(wire
-		(pts
-			(xy 143.51 142.24) (xy 143.51 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f2217df-cc49-45dd-a5fe-779ef787e2fd")
 	)
 	(wire
 		(pts
@@ -1702,6 +1682,16 @@
 			(type default)
 		)
 		(uuid "59494961-98a9-4c88-9e8e-78595b3bc8b4")
+	)
+	(wire
+		(pts
+			(xy 201.93 99.06) (xy 201.93 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59c6b639-9f9c-4683-9c74-e0b995664fd0")
 	)
 	(wire
 		(pts
@@ -1865,16 +1855,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 88.9) (xy 220.98 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7af9b695-1a22-48e0-915b-64e10c51871c")
-	)
-	(wire
-		(pts
 			(xy 175.26 82.55) (xy 170.18 82.55)
 		)
 		(stroke
@@ -1892,16 +1872,6 @@
 			(type default)
 		)
 		(uuid "7d2fc7fb-0263-48ff-a8f6-c0f0a1e84a02")
-	)
-	(wire
-		(pts
-			(xy 143.51 152.4) (xy 143.51 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f0c57f5-f930-41f1-bffb-30405fad4669")
 	)
 	(wire
 		(pts
@@ -2005,6 +1975,26 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 147.32) (xy 143.51 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96e6a016-d34b-4151-9d3a-e39e9a5d83d2")
+	)
+	(wire
+		(pts
+			(xy 220.98 85.09) (xy 220.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9805e8b2-a6a3-45f7-8051-4f328647a03c")
+	)
+	(wire
+		(pts
 			(xy 142.24 72.39) (xy 147.32 72.39)
 		)
 		(stroke
@@ -2012,6 +2002,16 @@
 			(type default)
 		)
 		(uuid "9a9b7bcc-dfdf-40fe-a333-1bc7622b7d4d")
+	)
+	(wire
+		(pts
+			(xy 143.51 147.32) (xy 143.51 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ad343d6-8dd3-484a-93d5-d1fc7f280622")
 	)
 	(wire
 		(pts
@@ -2095,6 +2095,36 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 95.25) (xy 220.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4cfba87-a1b6-4aac-ad71-50d5c65607fa")
+	)
+	(wire
+		(pts
+			(xy 69.85 152.4) (xy 132.08 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c75579-a815-46af-93c1-249adc6cc176")
+	)
+	(wire
+		(pts
+			(xy 147.32 99.06) (xy 201.93 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7643c7f-b8b9-44ae-b27b-9682a7067f57")
+	)
+	(wire
+		(pts
 			(xy 254 68.58) (xy 254 87.63)
 		)
 		(stroke
@@ -2112,16 +2142,6 @@
 			(type default)
 		)
 		(uuid "aca07045-7387-4561-9d84-51675857ae48")
-	)
-	(wire
-		(pts
-			(xy 220.98 99.06) (xy 220.98 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afb9cacb-d6af-496c-b13b-3d04a6fa3696")
 	)
 	(wire
 		(pts
@@ -2202,6 +2222,16 @@
 			(type default)
 		)
 		(uuid "bf398589-b2c6-480f-8144-de4f702105a8")
+	)
+	(wire
+		(pts
+			(xy 220.98 85.09) (xy 233.68 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf678e60-54b1-4a36-90b5-bc2008903d7e")
 	)
 	(wire
 		(pts
@@ -2365,7 +2395,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 138.43) (xy 139.7 138.43)
+			(xy 139.7 138.43) (xy 143.51 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2385,7 +2415,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 85.09) (xy 217.17 85.09)
+			(xy 217.17 85.09) (xy 220.98 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2405,6 +2435,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 161.29) (xy 143.51 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0619510-bac3-4675-a031-80e2c076d2f4")
+	)
+	(wire
+		(pts
 			(xy 233.68 129.54) (xy 227.33 129.54)
 		)
 		(stroke
@@ -2412,16 +2452,6 @@
 			(type default)
 		)
 		(uuid "e120b5f9-ddb3-40f6-a6b9-d251065f66ac")
-	)
-	(wire
-		(pts
-			(xy 147.32 99.06) (xy 220.98 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e202a063-223a-4455-81e4-7304bca38084")
 	)
 	(wire
 		(pts
@@ -2462,16 +2492,6 @@
 			(type default)
 		)
 		(uuid "e4a105b5-48ac-45c9-b3b6-e96933300c98")
-	)
-	(wire
-		(pts
-			(xy 220.98 85.09) (xy 233.68 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4a6a6d2-10fe-4da5-a0d7-a4e39368a213")
 	)
 	(wire
 		(pts
@@ -2575,6 +2595,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 152.4) (xy 132.08 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0057a31-f0b1-437f-b58b-d0ebd0018df5")
+	)
+	(wire
+		(pts
 			(xy 101.6 74.93) (xy 101.6 82.55)
 		)
 		(stroke
@@ -2653,6 +2683,16 @@
 		)
 		(uuid "fea1b8e1-19d0-452c-a351-5b32848aaabc")
 	)
+	(wire
+		(pts
+			(xy 220.98 95.25) (xy 220.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff0aac91-4ad4-443b-9730-0c4bced3272b")
+	)
 	(label "B1_OUT"
 		(at 24.13 135.89 180)
 		(effects
@@ -2672,6 +2712,30 @@
 			(justify left bottom)
 		)
 		(uuid "9e193f8c-9368-4999-aa47-35b094c50890")
+	)
+	(global_label "VR"
+		(shape input)
+		(at 228.6 156.21 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "31c27eb0-8e58-4dd8-b395-79da8b895b14")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 161.5538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "+12V_RAIL"
 		(shape input)
@@ -2824,7 +2888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01a13a94-f14b-457a-95ba-3dbd203ba941")
-		(property "Reference" "C4"
+		(property "Reference" "C5"
 			(at 34.29 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2846,7 +2910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 33.9852 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2888,7 +2952,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -3022,7 +3086,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06224230-a2c3-4f8c-a843-19dd56a2afb6")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR033"
 			(at 214.63 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -3082,7 +3146,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR029")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -3099,7 +3163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07b5a53b-1c2e-4485-92cc-6a40bce09c0f")
-		(property "Reference" "R18"
+		(property "Reference" "R19"
 			(at 60.96 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3119,7 +3183,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 60.96 114.808 90)
 			(hide yes)
 			(show_name no)
@@ -3161,7 +3225,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R18")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -3178,7 +3242,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a22bccb-c8c5-4166-8800-9211a5cde343")
-		(property "Reference" "R17"
+		(property "Reference" "R18"
 			(at 57.15 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3198,7 +3262,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 57.15 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -3240,7 +3304,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R17")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3257,7 +3321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ad5d37f-6778-4cae-8510-78b1d0dbfa97")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR032"
 			(at 173.99 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3317,7 +3381,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR028")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -3335,7 +3399,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0eb1dbee-49d4-4639-9547-8519e3fafd0b")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR028"
 			(at 66.04 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3396,7 +3460,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR024")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -3413,7 +3477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ecac381-9ded-4abe-b0ce-ba2520233ba0")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 120.142 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3435,7 +3499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 119.0752 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -3477,7 +3541,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -3514,7 +3578,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_3314G_Vertical"
 			(at 86.36 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3609,7 +3673,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c00d3e3-da11-403b-a537-b213cb87f4e6")
-		(property "Reference" "R23"
+		(property "Reference" "R24"
 			(at 138.43 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3629,7 +3693,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 138.43 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -3671,7 +3735,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R23")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -3688,7 +3752,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c971f69-2229-4440-9629-effd3a5be343")
-		(property "Reference" "R27"
+		(property "Reference" "R28"
 			(at 213.36 66.294 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3708,7 +3772,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 213.36 70.358 90)
 			(hide yes)
 			(show_name no)
@@ -3750,7 +3814,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R27")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -3767,7 +3831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "314dbdf5-7595-41a4-9418-67ba08ef6930")
-		(property "Reference" "C12"
+		(property "Reference" "C13"
 			(at 197.612 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3789,7 +3853,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 196.5452 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3831,7 +3895,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C12")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -3848,7 +3912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a663ec6-81f6-4854-bb0d-f5b2b267dea7")
-		(property "Reference" "R14"
+		(property "Reference" "R15"
 			(at 41.91 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3858,7 +3922,7 @@
 				)
 			)
 		)
-		(property "Value" "56.2k"
+		(property "Value" "6.65k"
 			(at 41.91 82.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3868,7 +3932,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 41.91 81.788 90)
 			(hide yes)
 			(show_name no)
@@ -3910,7 +3974,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R14")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -3927,7 +3991,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a724b3a-c986-417b-a3ee-31e4527616a5")
-		(property "Reference" "R22"
+		(property "Reference" "R23"
 			(at 135.89 136.144 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +4011,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 135.89 140.208 90)
 			(hide yes)
 			(show_name no)
@@ -3989,7 +4053,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R22")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -4006,7 +4070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a981f9a-b608-474c-868c-4dbe2f1cbc49")
-		(property "Reference" "R21"
+		(property "Reference" "R22"
 			(at 135.89 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4016,7 +4080,7 @@
 				)
 			)
 		)
-		(property "Value" "26.1k"
+		(property "Value" "17.8k"
 			(at 135.89 124.206 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4026,7 +4090,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 135.89 123.698 90)
 			(hide yes)
 			(show_name no)
@@ -4068,7 +4132,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R21")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -4086,7 +4150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e724862-2b3c-478f-8a75-3a5f229deda5")
-		(property "Reference" "C5"
+		(property "Reference" "C6"
 			(at 50.8 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,7 +4172,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 47.9552 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4150,7 +4214,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C5")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -4168,7 +4232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a58e123-4299-46a7-a4da-501614a99792")
-		(property "Reference" "C13"
+		(property "Reference" "C14"
 			(at 218.44 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4190,7 +4254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 215.5952 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4232,7 +4296,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C13")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -4249,7 +4313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b8c1a7d-ed47-4853-b678-ab8817e8467c")
-		(property "Reference" "R26"
+		(property "Reference" "R27"
 			(at 209.55 138.684 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4259,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Value" "56.2k"
+		(property "Value" "28.7k"
 			(at 209.55 143.256 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +4333,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 209.55 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -4311,7 +4375,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R26")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -4328,7 +4392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50ea3ef4-20a0-495f-aa33-4af72dfd5f04")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 76.2 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4350,7 +4414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 75.8952 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4392,7 +4456,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4409,7 +4473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53420e30-43bf-4b1a-9059-f73dabd5eb16")
-		(property "Reference" "C7"
+		(property "Reference" "C8"
 			(at 69.85 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4429,7 +4493,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 73.66 67.6148 0)
 			(hide yes)
 			(show_name no)
@@ -4471,7 +4535,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C7")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -4488,7 +4552,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d9bee27-6793-47e0-b1ef-ff5fa5c405cc")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR026"
 			(at 49.53 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4548,7 +4612,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR022")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -4684,7 +4748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60fe766d-28fb-46aa-8a1a-0a496bec2a68")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR027"
 			(at 60.96 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4744,7 +4808,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR023")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4761,7 +4825,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65a84d45-5d69-4fee-a591-33c3c4f2ba66")
-		(property "Reference" "R16"
+		(property "Reference" "R17"
 			(at 53.34 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4781,7 +4845,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 53.34 81.788 90)
 			(hide yes)
 			(show_name no)
@@ -4823,7 +4887,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R16")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5091,7 +5155,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_3314G_Vertical"
 			(at 163.83 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5177,84 +5241,6 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 228.6 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ca3db18-da45-4380-a445-00d839fdd4fd")
-		(property "Reference" "#PWR031"
-			(at 228.6 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDA"
-			(at 228.6 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 228.6 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "878a3afd-e4a6-4748-be6c-011c4b5bd2b4")
-		)
-		(instances
-			(project "ECG-EOG-board"
-				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDA")
 		(at 127 82.55 0)
 		(unit 1)
 		(body_style 1)
@@ -5264,7 +5250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8441abb7-c324-4b06-bcec-a0dab081b180")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR030"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5324,7 +5310,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR026")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5341,7 +5327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8784efc3-dd0a-48ed-b823-f8b2e486ac59")
-		(property "Reference" "R31"
+		(property "Reference" "R32"
 			(at 224.79 118.364 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5351,7 +5337,7 @@
 				)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "28.7k"
 			(at 224.79 122.936 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5361,7 +5347,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 224.79 122.428 90)
 			(hide yes)
 			(show_name no)
@@ -5403,7 +5389,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R31")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -5420,7 +5406,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ef20d44-8964-405e-ab75-0ad6c335f457")
-		(property "Reference" "C3"
+		(property "Reference" "C4"
 			(at 34.29 22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5442,7 +5428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 33.9852 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5484,7 +5470,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -5492,7 +5478,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 220.98 92.71 180)
+		(at 220.98 101.6 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5501,8 +5487,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9404595e-df5f-426a-9c67-049d879f83ba")
-		(property "Reference" "R29"
-			(at 224.282 90.932 0)
+		(property "Reference" "R30"
+			(at 224.282 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5511,8 +5497,8 @@
 				)
 			)
 		)
-		(property "Value" "590k"
-			(at 224.79 94.234 0)
+		(property "Value" "931k"
+			(at 224.79 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5521,8 +5507,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 222.758 92.71 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 222.758 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5533,7 +5519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 92.71 0)
+			(at 220.98 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5544,7 +5530,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 220.98 92.71 0)
+			(at 220.98 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5563,7 +5549,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R29")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -5580,7 +5566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94c67f07-0c69-4c0c-b890-50bc55654e63")
-		(property "Reference" "R20"
+		(property "Reference" "R21"
 			(at 120.65 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5600,7 +5586,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 120.65 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -5642,7 +5628,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R20")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -5659,7 +5645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d811b2d-b88c-47ec-b630-35f7a02564fc")
-		(property "Reference" "R25"
+		(property "Reference" "R26"
 			(at 153.67 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5679,7 +5665,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 153.67 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -5721,7 +5707,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R25")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -5738,7 +5724,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fe7ae12-f730-4d5b-b40d-04ba3c9e33d7")
-		(property "Reference" "C14"
+		(property "Reference" "C15"
 			(at 237.49 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5758,7 +5744,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 241.3 128.5748 0)
 			(hide yes)
 			(show_name no)
@@ -5800,7 +5786,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C14")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -5817,7 +5803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b38c28c3-6cb2-4fd8-8b8b-6095c98cfa8b")
-		(property "Reference" "R15"
+		(property "Reference" "R16"
 			(at 43.18 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5837,7 +5823,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 43.18 114.808 90)
 			(hide yes)
 			(show_name no)
@@ -5879,7 +5865,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R15")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -5896,7 +5882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3e53325-ab42-44df-ab94-120bf64f712a")
-		(property "Reference" "C8"
+		(property "Reference" "C9"
 			(at 76.2 22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5918,7 +5904,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 75.8952 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5960,7 +5946,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C8")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5968,7 +5954,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 220.98 101.6 0)
+		(at 220.98 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5978,8 +5964,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8754ad7-d8eb-4787-b6fa-09ee0cc544aa")
-		(property "Reference" "#PWR030"
-			(at 220.98 107.95 0)
+		(property "Reference" "#PWR034"
+			(at 220.98 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5990,7 +5976,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 220.98 106.68 0)
+			(at 220.98 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6000,7 +5986,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 101.6 0)
+			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6011,7 +5997,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 101.6 0)
+			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6022,7 +6008,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 220.98 101.6 0)
+			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,7 +6024,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR030")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6055,7 +6041,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b91f16a2-b7e1-4dcd-a519-6a786bfc624e")
-		(property "Reference" "R19"
+		(property "Reference" "R20"
 			(at 76.2 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6065,7 +6051,7 @@
 				)
 			)
 		)
-		(property "Value" "21k"
+		(property "Value" "20k"
 			(at 76.2 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6075,7 +6061,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 76.2 114.808 90)
 			(hide yes)
 			(show_name no)
@@ -6117,7 +6103,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R19")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -6368,7 +6354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5d8c507-2a40-4bf0-ad6c-e3540b276e5b")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR029"
 			(at 96.52 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -6428,7 +6414,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR025")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6436,7 +6422,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 143.51 154.94 0)
+		(at 143.51 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6446,8 +6432,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb38c6c0-1f78-427b-9943-86663e9e36ee")
-		(property "Reference" "#PWR027"
-			(at 143.51 161.29 0)
+		(property "Reference" "#PWR031"
+			(at 143.51 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,7 +6444,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 143.51 160.02 0)
+			(at 143.51 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6468,7 +6454,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 154.94 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6479,7 +6465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 154.94 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6490,7 +6476,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 143.51 154.94 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6506,7 +6492,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR027")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -6523,7 +6509,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc46ae26-997d-4d96-a307-792ceb85d405")
-		(property "Reference" "C6"
+		(property "Reference" "C7"
 			(at 66.04 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6543,7 +6529,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 69.85 151.4348 0)
 			(hide yes)
 			(show_name no)
@@ -6585,7 +6571,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C6")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -6602,7 +6588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf1b25aa-d806-4c2b-a6dd-3b0c6c577f8d")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 143.51 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6622,7 +6608,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 147.32 98.0948 0)
 			(hide yes)
 			(show_name no)
@@ -6664,7 +6650,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -6681,7 +6667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7dbd655-4793-4e88-ad6e-93b42937e8bb")
-		(property "Reference" "R28"
+		(property "Reference" "R29"
 			(at 213.36 82.804 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6701,7 +6687,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 213.36 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -6743,7 +6729,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R28")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -6877,7 +6863,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8870e48-9cff-4d7b-8d60-850b5d94c1bc")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR024"
 			(at 24.13 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6938,7 +6924,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR020")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6946,7 +6932,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 143.51 146.05 180)
+		(at 143.51 157.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6955,8 +6941,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f19966ef-22f0-45c0-8206-56fee4b4684f")
-		(property "Reference" "R24"
-			(at 146.812 144.272 0)
+		(property "Reference" "R25"
+			(at 146.812 155.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6966,7 +6952,7 @@
 			)
 		)
 		(property "Value" "590k"
-			(at 147.32 147.574 0)
+			(at 147.32 159.004 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6975,8 +6961,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 145.288 146.05 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 145.288 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6987,7 +6973,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 146.05 0)
+			(at 143.51 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6998,7 +6984,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 143.51 146.05 0)
+			(at 143.51 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7017,7 +7003,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R24")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -7034,7 +7020,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4a617c3-64d0-4546-9db4-e5c0b2f889c6")
-		(property "Reference" "R30"
+		(property "Reference" "R31"
 			(at 220.98 138.684 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7044,7 +7030,7 @@
 				)
 			)
 		)
-		(property "Value" "56.2k"
+		(property "Value" "392k"
 			(at 220.98 143.256 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7054,7 +7040,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 220.98 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -7096,7 +7082,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "R30")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -7229,7 +7215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f84f6139-7a9d-46d2-b8d1-04707103eafd")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR025"
 			(at 46.99 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7289,7 +7275,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/2413b680-9a3d-45c8-899d-b80c94e3d1e5"
-					(reference "#PWR021")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)

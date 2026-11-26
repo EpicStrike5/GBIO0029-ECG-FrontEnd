@@ -5,6 +5,399 @@
 	(uuid "8bd770fd-aa53-4482-a21e-3f200daddc0b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Conn_01x07_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x07_Socket"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x07, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x07_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 7.62) (xy -0.508 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 7.112)
+					(mid -0.5058 7.62)
+					(end 0 8.128)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -2303,6 +2696,12 @@
 		(uuid "1c48930e-b232-4979-9ea5-bfafa0c83173")
 	)
 	(junction
+		(at 173.99 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20464413-8b80-4b70-af87-6d15b99bec6b")
+	)
+	(junction
 		(at 26.67 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2403,6 +2802,16 @@
 	(no_connect
 		(at 71.12 29.21)
 		(uuid "c83887a3-f8d2-40a6-a2f0-ba1da84d318e")
+	)
+	(wire
+		(pts
+			(xy 171.45 50.8) (xy 173.99 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11596c74-5063-4c20-8049-17a676165c60")
 	)
 	(wire
 		(pts
@@ -2546,6 +2955,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 60.96) (xy 200.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42bb0c92-7905-463b-9d1d-e0f704048c36")
+	)
+	(wire
+		(pts
 			(xy 229.87 115.57) (xy 229.87 119.38)
 		)
 		(stroke
@@ -2566,6 +2985,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 48.26) (xy 200.66 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b02f94e-7f26-46f7-b797-c72ec9104446")
+	)
+	(wire
+		(pts
 			(xy 59.69 134.62) (xy 59.69 137.16)
 		)
 		(stroke
@@ -2573,6 +3002,16 @@
 			(type default)
 		)
 		(uuid "4d97e0e2-d67d-4ec1-8a38-dc1a7cf8575c")
+	)
+	(wire
+		(pts
+			(xy 196.85 58.42) (xy 200.66 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc08b7d-72a2-4ce1-bd1f-4f295c15ee00")
 	)
 	(wire
 		(pts
@@ -2616,6 +3055,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 45.72) (xy 200.66 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6433b3f2-c721-4348-a349-9522995c33e0")
+	)
+	(wire
+		(pts
 			(xy 245.11 106.68) (xy 245.11 105.41)
 		)
 		(stroke
@@ -2653,6 +3102,16 @@
 			(type default)
 		)
 		(uuid "781288f8-ce33-43bb-8c29-95e8e21220f2")
+	)
+	(wire
+		(pts
+			(xy 195.58 55.88) (xy 200.66 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79436a71-49fd-4764-adce-e10d21c8b15d")
 	)
 	(wire
 		(pts
@@ -2776,6 +3235,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 50.8) (xy 200.66 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7d480d8-a9d5-4e16-9b3f-9f6b970cfdf2")
+	)
+	(wire
+		(pts
 			(xy 229.87 105.41) (xy 245.11 105.41)
 		)
 		(stroke
@@ -2886,6 +3355,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 53.34) (xy 200.66 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c25e31-a0f9-41d1-90d9-e213fd14355d")
+	)
+	(wire
+		(pts
 			(xy 59.69 123.19) (xy 68.58 123.19)
 		)
 		(stroke
@@ -2903,6 +3382,16 @@
 			(type default)
 		)
 		(uuid "ed2e8057-d7c7-4d9e-a3d4-745543845ea6")
+	)
+	(wire
+		(pts
+			(xy 196.85 60.96) (xy 196.85 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef2e455d-4115-4ae3-90c6-9bba8881f08d")
 	)
 	(wire
 		(pts
@@ -50031,7 +50520,17 @@
 		)
 		(uuid "55519cf4-9e35-449c-ab07-98d6ce820665")
 	)
-	(label "OLED_SCL"
+	(label "OLED_CS"
+		(at 195.58 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "65fb4965-0af7-41bc-ad76-4c22806a1448")
+	)
+	(label "OLED_SCK"
 		(at 86.36 60.96 0)
 		(effects
 			(font
@@ -50051,7 +50550,7 @@
 		)
 		(uuid "6981d801-8447-4d40-aa18-bc6fc799f8c5")
 	)
-	(label "OLED_DS"
+	(label "OLED_DC"
 		(at 86.36 57.15 0)
 		(effects
 			(font
@@ -50081,7 +50580,17 @@
 		)
 		(uuid "8a37a542-ff0d-4b29-896a-055845be5a45")
 	)
-	(label "OLED_SDA"
+	(label "OLED_MOSI"
+		(at 195.58 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "940e0de4-fa2f-49d5-9ac8-8552b3b8b4a9")
+	)
+	(label "OLED_MOSI"
 		(at 86.36 53.34 0)
 		(effects
 			(font
@@ -50121,6 +50630,16 @@
 		)
 		(uuid "ac6efc99-b6b0-453d-9e9d-fa2dcbf07279")
 	)
+	(label "OLED_DC"
+		(at 195.58 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "adc75692-71e2-4ee1-b45d-e137f151d65b")
+	)
 	(label "OUT_I2C"
 		(at 149.86 130.81 180)
 		(effects
@@ -50130,6 +50649,16 @@
 			(justify right bottom)
 		)
 		(uuid "b1969649-db1c-4664-9c52-9140e638b380")
+	)
+	(label "OLED_SCK"
+		(at 195.58 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d2a4ded6-815b-49d5-bf7a-673b4b62f538")
 	)
 	(label "OUT_DC-EN"
 		(at 36.83 175.26 180)
@@ -50186,7 +50715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05567fc8-e907-40a5-a91c-3eab4da6a9fc")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG01"
 			(at 69.215 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -50247,7 +50776,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#FLG03")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -50395,6 +50924,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 196.85 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0da5ca64-48c6-495b-971e-e63792dda09c")
+		(property "Reference" "#PWR020"
+			(at 200.66 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 193.04 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 196.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f0fda89-b253-4b61-adb2-b583c2e034df")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 104.14 139.7 0)
 		(unit 1)
@@ -50506,7 +51114,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 224.79 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -50588,7 +51196,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 224.79 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -50668,7 +51276,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 100.33 132.588 90)
 			(hide yes)
 			(show_name no)
@@ -50795,6 +51403,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDD")
+		(at 173.99 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "263150d5-a311-454d-9b68-49bc9dd6f0b6")
+		(property "Reference" "#PWR019"
+			(at 173.99 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 173.99 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 173.99 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e61181bc-7a64-4358-aa97-189080634532")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 167.64 118.11 90)
 		(unit 1)
@@ -50828,7 +51514,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 167.64 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -50920,7 +51606,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 159.258 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -50978,10 +51664,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "30455b48-d926-40be-a7f6-73274b3b93b7")
-		(property "Reference" "C2"
-			(at 248.92 135.8899 0)
+		(property "Reference" "C3"
+			(at 247.396 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50992,7 +51677,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 248.92 138.4299 0)
+			(at 247.396 138.938 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51002,7 +51687,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 246.0752 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -51024,7 +51709,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "X7R"
 			(at 245.11 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -51044,7 +51729,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "C2")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -51140,7 +51825,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45572a9b-c398-40a0-997b-bf81b6b6a5bb")
-		(property "Reference" "R11"
+		(property "Reference" "R12"
 			(at 170.18 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51162,7 +51847,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 169.418 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -51204,7 +51889,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "R11")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -51368,6 +52053,85 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 167.64 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50e30e33-d937-45dd-bfb3-a0fade5769e8")
+		(property "Reference" "R11"
+			(at 167.64 48.514 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 167.64 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 167.64 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 167.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5693b1d3-a5e4-4207-81a4-77bb33a9a5c3")
+		)
+		(pin "2"
+			(uuid "8e495504-c2e4-4736-bf9c-ad84295ccaec")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 44.45 129.54 90)
 		(unit 1)
 		(body_style 1)
@@ -51398,7 +52162,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 44.45 131.318 90)
 			(hide yes)
 			(show_name no)
@@ -51479,7 +52243,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 52.578 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -51627,7 +52391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6167e583-8bb1-40f3-aac3-7f37165c1802")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG03"
 			(at 90.17 47.625 0)
 			(hide yes)
 			(show_name no)
@@ -51688,7 +52452,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#FLG02")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -51727,7 +52491,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 52.578 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -51809,7 +52573,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 114.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -51900,7 +52664,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 44.45 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -52058,7 +52822,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 153.67 132.588 90)
 			(hide yes)
 			(show_name no)
@@ -52179,6 +52943,85 @@
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 163.83 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "701fe8af-00c4-4f7f-9221-cc99222d7d02")
+		(property "Reference" "#PWR016"
+			(at 167.64 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 160.02 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 163.83 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "895ef07b-927f-44d7-937c-17ae17e77c96")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -52441,7 +53284,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9027fe38-390a-4259-af58-55d5e88a59ec")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR022"
 			(at 229.87 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -52501,7 +53344,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#PWR018")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -52529,7 +53372,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ALRT"
+		(property "Value" "SCL"
 			(at 24.13 62.9921 0)
 			(hide yes)
 			(show_name no)
@@ -52541,7 +53384,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 21.59 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -52686,7 +53529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a68fb6b1-8749-4813-aff8-91312ff58fea")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR017"
 			(at 167.64 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -52746,7 +53589,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#PWR016")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -52763,7 +53606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abfe3a61-a480-4830-bee7-4bbcf4a62d44")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 223.52 103.124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52783,7 +53626,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 223.52 107.188 90)
 			(hide yes)
 			(show_name no)
@@ -52825,7 +53668,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -52843,7 +53686,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac01f8ca-c10a-481e-a47c-f73a40726058")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR018"
 			(at 167.64 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -52903,7 +53746,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#PWR017")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -53010,7 +53853,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ALRT"
+		(property "Value" "SDA"
 			(at 29.21 55.1179 0)
 			(hide yes)
 			(show_name no)
@@ -53022,7 +53865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 31.75 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -53225,6 +54068,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x07_Socket")
+		(at 205.74 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bcea2676-9972-4b40-ab7e-1315ed39cf14")
+		(property "Reference" "J4"
+			(at 207.01 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OLED"
+			(at 207.01 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical"
+			(at 205.74 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated"
+			(at 205.74 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "88e0a2a8-3c6c-4444-abbb-44dc942fad0b")
+		)
+		(pin "7"
+			(uuid "28186b2f-143e-436a-a4c7-e71bb643baff")
+		)
+		(pin "1"
+			(uuid "8be669d7-47c3-4831-a0dc-0bc543ed7ff1")
+		)
+		(pin "2"
+			(uuid "5603d0db-b77d-4633-b36e-c5bd5289ff49")
+		)
+		(pin "5"
+			(uuid "de926163-ad5d-45ce-b645-ad30cff7ede2")
+		)
+		(pin "4"
+			(uuid "ebf3bb40-f2c8-4c25-b0ed-472e96fe5ac9")
+		)
+		(pin "3"
+			(uuid "fcd3d489-dcfd-4024-ae4c-e8c7be573198")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 104.14 135.89 180)
 		(unit 1)
@@ -53257,7 +54197,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 105.918 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -53421,7 +54361,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d001e52d-930c-4102-b11f-5452a15ef689")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 90.17 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -53482,7 +54422,85 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#FLG01")
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 196.85 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d03138ae-e043-49e1-91f1-7ab88c93777c")
+		(property "Reference" "#PWR021"
+			(at 196.85 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 196.85 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 196.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22c9e629-4fe9-4f05-a42c-1d15334db093")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -53498,10 +54516,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d282abee-adcd-4b3f-9491-6b04ab675424")
-		(property "Reference" "C1"
-			(at 248.92 109.2199 0)
+		(property "Reference" "C2"
+			(at 247.396 108.458 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53512,7 +54529,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 248.92 111.7599 0)
+			(at 247.396 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53522,7 +54539,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 246.0752 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -53544,7 +54561,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "X7R"
 			(at 245.11 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -53564,7 +54581,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -53581,7 +54598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d95ad4b3-7cb6-499e-8380-ccce4a6e39de")
-		(property "Reference" "R13"
+		(property "Reference" "R14"
 			(at 223.52 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53601,7 +54618,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 223.52 133.858 90)
 			(hide yes)
 			(show_name no)
@@ -53643,7 +54660,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "R13")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -53661,7 +54678,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da2aef7b-7c4d-4d7d-aeb8-5e821ccb7eb9")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR023"
 			(at 229.87 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -53721,7 +54738,7 @@
 		(instances
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
-					(reference "#PWR019")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -53849,7 +54866,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 61.468 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -53931,7 +54948,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 116.078 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -54091,7 +55108,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 59.69 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -54145,6 +55162,87 @@
 			(project "ECG-EOG-board"
 				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 173.99 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5fdeb05-dc61-4ffe-a323-f7d112de3d67")
+		(property "Reference" "C1"
+			(at 175.514 52.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 175.514 56.642 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 174.9552 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "X7R"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7ffbdf4d-72c8-4ce2-a8b5-e7a36801c117")
+		)
+		(pin "1"
+			(uuid "c1e50b75-98bc-46bb-a4f2-c5bec7fd9c3b")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "C1")
 					(unit 1)
 				)
 			)
