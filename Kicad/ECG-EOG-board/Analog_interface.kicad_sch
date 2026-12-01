@@ -3797,6 +3797,12 @@
 		(uuid "ca5d0218-d02d-4157-83e6-f0b05709987f")
 	)
 	(junction
+		(at 50.8 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cad19fec-b404-4084-a449-8bef91087d4c")
+	)
+	(junction
 		(at 176.53 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4242,6 +4248,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 33.02) (xy 48.26 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b4e3c8b-8b2c-4b0b-a95d-7219fa4a3705")
+	)
+	(wire
+		(pts
 			(xy 114.3 132.08) (xy 123.19 132.08)
 		)
 		(stroke
@@ -4392,7 +4408,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 33.02) (xy 48.26 33.02)
+			(xy 52.07 33.02) (xy 50.8 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5269,14 +5285,14 @@
 	)
 	(hierarchical_label "B2_OUT"
 		(shape input)
-		(at 175.26 111.76 180)
+		(at 173.99 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "6984df6b-41b8-433c-bac1-683e2d791783")
+		(uuid "86bd39f5-c0cb-4047-b45e-ada5de718626")
 	)
 	(hierarchical_label "V_CTRL"
 		(shape input)
@@ -5288,6 +5304,17 @@
 			(justify left)
 		)
 		(uuid "911c167a-5adc-4a68-a472-4db1fac0f41c")
+	)
+	(hierarchical_label "A_OUT"
+		(shape input)
+		(at 175.26 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b6e261c8-c471-44ae-8372-1bc034723fbf")
 	)
 	(hierarchical_label "FLT_OUT"
 		(shape input)
@@ -5310,17 +5337,6 @@
 			(justify right)
 		)
 		(uuid "eab16be7-d8d2-4062-b92d-b5d1ef27a804")
-	)
-	(hierarchical_label "A_OUT"
-		(shape input)
-		(at 173.99 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fc089a80-030f-440d-9e9d-dd84613a5d94")
 	)
 	(netclass_flag ""
 		(length 2.54)
@@ -6673,6 +6689,85 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
+		(at 50.8 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25dc6c46-d3cd-4cdb-85bd-e7b6c4b5e1c2")
+		(property "Reference" "TP13"
+			(at 51.816 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 53.34 30.9879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 55.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 50.8 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72d932f9-c332-4a7a-bb1a-8146d0b9780d")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/9dcf53e8-7283-4241-9703-58bf6e3cf4b9"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
 		(at 176.53 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -6705,7 +6800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 181.61 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7295,7 +7390,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 181.61 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10646,7 +10741,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 172.72 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -11992,7 +12087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 185.42 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12805,7 +12900,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 269.24 90.17 0)
 			(hide yes)
 			(show_name no)

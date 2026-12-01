@@ -2726,6 +2726,12 @@
 		(uuid "4f01f040-c9b9-4b18-a45e-fbb54c9fe335")
 	)
 	(junction
+		(at 105.41 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b2c6f42-3cd6-4472-9d88-6ca5190092cd")
+	)
+	(junction
 		(at 26.67 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3015,16 +3021,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 45.72) (xy 96.52 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5182a412-f8dd-443f-9b8b-d44abb3b40e8")
-	)
-	(wire
-		(pts
 			(xy 86.36 49.53) (xy 90.17 49.53)
 		)
 		(stroke
@@ -3215,6 +3211,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 45.72) (xy 105.41 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a19c08d5-0797-4a0b-9787-02865aeb5950")
+	)
+	(wire
+		(pts
 			(xy 167.64 135.89) (xy 167.64 139.7)
 		)
 		(stroke
@@ -3322,6 +3328,16 @@
 			(type default)
 		)
 		(uuid "d4d3fdce-3e34-4452-ace5-b14bfda9c875")
+	)
+	(wire
+		(pts
+			(xy 105.41 45.72) (xy 109.22 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8bffeda-64ed-4ab9-9f12-7900dc4e0409")
 	)
 	(wire
 		(pts
@@ -51003,6 +51019,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 105.41 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e505040-272a-4617-8dc3-df9589bdf69b")
+		(property "Reference" "TP15"
+			(at 100.076 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SDA"
+			(at 107.95 43.6879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 110.49 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 105.41 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7803b695-b29e-4753-a66c-9ac721a6fbee")
+		)
+		(instances
+			(project "ECG-EOG-board"
+				(path "/a82bd10b-39cf-4e13-890e-43f54d6bb97d/00f0c479-a66b-4740-b327-b136bf98faa4"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 104.14 139.7 0)
 		(unit 1)
@@ -53990,7 +54085,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 96.52 45.72 90)
+		(at 109.22 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54001,7 +54096,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb1d2d9a-47b2-4815-9add-3d7c4b826670")
 		(property "Reference" "#PWR011"
-			(at 102.87 45.72 0)
+			(at 115.57 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54012,7 +54107,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 100.33 45.7199 90)
+			(at 113.03 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54023,7 +54118,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 45.72 0)
+			(at 109.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54034,7 +54129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 45.72 0)
+			(at 109.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54045,7 +54140,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 96.52 45.72 0)
+			(at 109.22 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
