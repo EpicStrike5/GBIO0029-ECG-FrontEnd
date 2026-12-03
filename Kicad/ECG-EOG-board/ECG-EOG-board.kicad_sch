@@ -631,7 +631,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm_Pad"
+		(property "Footprint" "575-4:Keystone_575-4_BananaJack"
 			(at 71.12 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -783,7 +783,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm_Pad"
+		(property "Footprint" "575-4:Keystone_575-4_BananaJack"
 			(at 71.12 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -935,7 +935,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm_Pad"
+		(property "Footprint" "575-4:Keystone_575-4_BananaJack"
 			(at 71.12 100.33 0)
 			(hide yes)
 			(show_name no)

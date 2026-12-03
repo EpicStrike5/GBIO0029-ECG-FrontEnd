@@ -1179,12 +1179,6 @@
 		(uuid "098c4d15-4196-466e-81cd-27cd78866def")
 	)
 	(junction
-		(at 49.53 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a09eefd-4993-441c-8b4a-4a91a9b234d1")
-	)
-	(junction
 		(at 147.32 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1231,6 +1225,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51cd765a-1a80-4054-bd5e-23323f2ed32d")
+	)
+	(junction
+		(at 49.53 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54ae944e-4c19-439a-a8d4-16ecc735fd7c")
 	)
 	(junction
 		(at 92.71 121.92)
@@ -1335,6 +1335,12 @@
 		(uuid "c41e0e34-9394-48b9-80cb-4fca9f27a699")
 	)
 	(junction
+		(at 143.51 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6bb5dce-5aa1-439f-91c2-2aef737c1511")
+	)
+	(junction
 		(at 191.77 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1363,12 +1369,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dadda226-ee33-4975-98ae-fbbdd5c6b48a")
-	)
-	(junction
-		(at 143.51 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e8d108b0-1ac4-45a3-acf1-3c67acc1aefb")
 	)
 	(junction
 		(at 92.71 113.03)
@@ -1434,6 +1434,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 113.03) (xy 49.53 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e646779-f487-42d1-a2b9-0425501a475a")
+	)
+	(wire
+		(pts
 			(xy 59.69 80.01) (xy 62.23 80.01)
 		)
 		(stroke
@@ -1474,16 +1484,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 125.73) (xy 69.85 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e205d20-c46f-44fa-85e3-b061122d54be")
-	)
-	(wire
-		(pts
 			(xy 46.99 113.03) (xy 49.53 113.03)
 		)
 		(stroke
@@ -1501,16 +1501,6 @@
 			(type default)
 		)
 		(uuid "21f0d359-a6ca-4b93-a4a5-917e648c9637")
-	)
-	(wire
-		(pts
-			(xy 154.94 143.51) (xy 154.94 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23ea7044-e41f-4bde-8ba2-68263ed2c4cd")
 	)
 	(wire
 		(pts
@@ -1584,6 +1574,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 113.03) (xy 57.15 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ab613c6-b292-41ed-ad1e-4f59fef37305")
+	)
+	(wire
+		(pts
 			(xy 124.46 59.69) (xy 127 59.69)
 		)
 		(stroke
@@ -1591,16 +1591,6 @@
 			(type default)
 		)
 		(uuid "2c2eba8d-c249-4882-86c8-4c488a11e6f3")
-	)
-	(wire
-		(pts
-			(xy 170.18 140.97) (xy 176.53 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30a11e06-f9cf-4d7d-a9f2-8e829efbd443")
 	)
 	(wire
 		(pts
@@ -1624,6 +1614,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 138.43) (xy 154.94 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ff8d468-257b-491c-9403-3a66284e1def")
+	)
+	(wire
+		(pts
 			(xy 24.13 135.89) (xy 33.02 135.89)
 		)
 		(stroke
@@ -1641,6 +1641,16 @@
 			(type default)
 		)
 		(uuid "438491d8-8baf-4941-b8b7-c98c9fda7025")
+	)
+	(wire
+		(pts
+			(xy 49.53 128.27) (xy 49.53 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "438e5e42-d6e1-4200-a425-f6f5dcd235eb")
 	)
 	(wire
 		(pts
@@ -1754,13 +1764,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 128.27) (xy 49.53 135.89)
+			(xy 154.94 143.51) (xy 154.94 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f6fbaf8-980f-4092-a792-9a44677ea192")
+		(uuid "4fc034ab-a83c-437a-87e4-e62de1e0e378")
 	)
 	(wire
 		(pts
@@ -1851,16 +1861,6 @@
 			(type default)
 		)
 		(uuid "5b21aac4-c84e-4f9d-857a-cdef26b4de9b")
-	)
-	(wire
-		(pts
-			(xy 49.53 113.03) (xy 49.53 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b86497e-0d17-4fac-887c-8369dafd67f7")
 	)
 	(wire
 		(pts
@@ -2091,16 +2091,6 @@
 			(type default)
 		)
 		(uuid "85d1db56-1cff-49e4-b0d8-aefd1c3aa990")
-	)
-	(wire
-		(pts
-			(xy 143.51 138.43) (xy 154.94 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "874a9d51-91e0-4b20-b5e9-c8863edbf3c0")
 	)
 	(wire
 		(pts
@@ -2614,6 +2604,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 140.97) (xy 176.53 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3b39397-2e61-4af7-b8df-13bde8abf5d9")
+	)
+	(wire
+		(pts
 			(xy 170.18 59.69) (xy 167.64 59.69)
 		)
 		(stroke
@@ -2764,6 +2764,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 125.73) (xy 69.85 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a2b8cb-29e8-494a-8d10-917961e2025c")
+	)
+	(wire
+		(pts
 			(xy 39.37 113.03) (xy 33.02 113.03)
 		)
 		(stroke
@@ -2771,16 +2781,6 @@
 			(type default)
 		)
 		(uuid "f7d1f970-d76b-4dbf-81d1-cc02cfd5844b")
-	)
-	(wire
-		(pts
-			(xy 49.53 113.03) (xy 57.15 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fabb663e-ad8f-4f60-b085-ab947740c760")
 	)
 	(wire
 		(pts
@@ -5141,6 +5141,7 @@
 	(symbol
 		(lib_id "OPA4991:OPA4991QDRQ1")
 		(at 57.15 125.73 0)
+		(mirror x)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5150,7 +5151,7 @@
 		(dnp no)
 		(uuid "679c0296-6bc6-4893-9501-29540545f534")
 		(property "Reference" "U2"
-			(at 53.594 119.38 0)
+			(at 53.594 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5160,7 +5161,7 @@
 			)
 		)
 		(property "Value" "OPA4991QDRQ1"
-			(at 59.182 132.334 0)
+			(at 59.182 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5170,7 +5171,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 55.88 123.19 0)
+			(at 55.88 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5181,7 +5182,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4991.pdf?ts=1795561042159&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FOPA4991"
-			(at 58.42 120.65 0)
+			(at 58.42 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +6321,6 @@
 	(symbol
 		(lib_id "OPA4991:OPA4991QDRQ1")
 		(at 162.56 140.97 0)
-		(mirror x)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6330,7 +6330,7 @@
 		(dnp no)
 		(uuid "ba2e363f-f5a0-47a3-828d-63b55e0cdc25")
 		(property "Reference" "U2"
-			(at 159.004 147.32 0)
+			(at 159.004 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6340,7 +6340,7 @@
 			)
 		)
 		(property "Value" "OPA4991QDRQ1"
-			(at 164.592 134.62 0)
+			(at 164.592 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6350,7 +6350,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 161.29 143.51 0)
+			(at 161.29 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,7 +6361,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4991.pdf?ts=1795561042159&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FOPA4991"
-			(at 163.83 146.05 0)
+			(at 163.83 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

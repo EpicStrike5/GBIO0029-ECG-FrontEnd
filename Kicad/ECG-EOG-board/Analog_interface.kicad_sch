@@ -6778,7 +6778,7 @@
 		(dnp no)
 		(uuid "260ff367-e431-4eee-9246-c632d5b7034e")
 		(property "Reference" "TP8"
-			(at 177.546 75.438 0)
+			(at 176.022 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7368,7 +7368,7 @@
 		(dnp no)
 		(uuid "3b82c3ff-9401-416d-8126-e868af3d3810")
 		(property "Reference" "TP9"
-			(at 177.546 108.458 0)
+			(at 176.022 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

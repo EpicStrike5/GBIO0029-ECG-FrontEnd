@@ -2,4 +2,6 @@
 	(version 7)
 	(lib (name "Xiao_seed") (type "KiCad") (uri "${KIPRJMOD}/Lib/Xiao_seed") (options "") (descr ""))
 	(lib (name "PSU_12V") (type "KiCad") (uri "${KIPRJMOD}/Lib/RS3K-0512D_H3") (options "") (descr ""))
+	(lib (name "575-4") (type "KiCad") (uri "${KIPRJMOD}/Lib/Keystone_575-4") (options "") (descr ""))
+	(lib (name "Silkscreens") (type "KiCad") (uri "${KIPRJMOD}/Silk") (options "") (descr ""))
 )
